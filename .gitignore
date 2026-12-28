@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+*.log
+
+# Local visual review captures; the site's actual media stays in assets/.
+/case-preview.png
+/case-structure-preview.png
+/contacts-localized-preview.png
+/preview.png
+/preview-v3.png
+/projects-preview.png
+/scroll-preview.png
+/scroll-start.png
+/scroll-stopped.png

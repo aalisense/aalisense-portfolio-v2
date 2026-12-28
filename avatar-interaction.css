@@ -1,0 +1,10 @@
+.avatar-stage{position:relative;isolation:isolate;overflow:visible;perspective:900px}
+.avatar-trigger{display:block;align-self:end;width:300px;height:280px;padding:0;border:0;background:transparent;cursor:pointer;filter:drop-shadow(0 8px 10px #00000012)}
+.avatar-trigger img{width:100%;height:100%;object-fit:contain;object-position:center bottom;pointer-events:none;user-select:none}
+.avatar-trigger:focus-visible{outline:2px solid #111;outline-offset:4px;border-radius:22px}
+.avatar-particles{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:visible}
+.avatar-particle{position:absolute;left:50%;top:49%;font-size:var(--particle-size,28px);line-height:1;opacity:0;transform:translate(-50%,-50%) scale(.35);animation:avatar-burst var(--particle-duration,1.35s) cubic-bezier(.18,.72,.28,1) forwards;filter:drop-shadow(0 3px 4px #0002)}
+@keyframes avatar-burst{0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(0)}12%{opacity:1}70%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--particle-x)),calc(-50% + var(--particle-y))) scale(var(--particle-scale,1)) rotate(var(--particle-spin))}}
+@media(max-width:800px){.avatar-trigger{width:245px;height:230px}}
+@media(max-width:600px){.avatar-trigger{width:215px;height:200px}}
+@media(prefers-reduced-motion:reduce){.avatar-particle{animation-duration:.15s}}

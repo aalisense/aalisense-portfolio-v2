@@ -1,0 +1,247 @@
+/* The portfolio wall is the only expressive surface; the product story stays quiet. */
+:root {
+  --paper: #fff;
+  --white: #fff;
+  --ink: #000;
+  --muted: #5f6368;
+  --line: #e8e8e8;
+}
+
+html { scroll-behavior: auto; }
+body { background: #fff; color: #000; }
+.site-header { background: #fff; border-bottom-color: #e9e9e9; }
+.top-nav a { color: #202020; }
+.contact-button, .language-switch button[aria-pressed=true] { background: #000; }
+
+/* Equal sized project covers, clustered like a wall of work. */
+.hero {
+  height: calc(100svh - 76px);
+  min-height: 660px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 24px 34px;
+  background: #101114;
+  color: #fff;
+  overflow: hidden;
+}
+.hero-meta {
+  top: 24px;
+  color: #d8dadd;
+  font-weight: 500;
+  letter-spacing: .01em;
+}
+.floating-gallery {
+  position: relative;
+  inset: auto;
+  flex: 1 1 auto;
+  width: min(100%, 1080px);
+  min-height: 380px;
+  margin: 0 auto;
+  perspective: 1050px;
+  transform-style: flat;
+}
+.floating-gallery .float-card {
+  --tx: 0px;
+  --ty: 0px;
+  --motion-x: 0deg;
+  --motion-y: 0deg;
+  position: absolute;
+  right: auto;
+  bottom: auto;
+  width: clamp(155px, 13vw, 190px);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  border: 1px solid #ffffff55;
+  border-radius: 6px;
+  background: #24262a;
+  box-shadow: 0 22px 42px #0008, 0 2px 8px #0006;
+  transform-origin: center;
+  transform: translate3d(calc(-50% + var(--tx)), calc(-50% + var(--ty)), 0)
+    rotateZ(var(--rz)) rotateX(calc(var(--rx) + var(--motion-y)))
+    rotateY(calc(var(--ry) + var(--motion-x)));
+  transition: transform .48s cubic-bezier(.2,.7,.2,1), box-shadow .3s;
+  animation: drift 8s ease-in-out infinite alternate;
+}
+.floating-gallery .float-card:hover,
+.floating-gallery .float-card:focus-visible {
+  z-index: 20;
+  transform: translate3d(calc(-50% + var(--tx)), calc(-50% + var(--ty) - 15px), 55px)
+    rotateZ(0deg) rotateX(0deg) rotateY(0deg) scale(1.06);
+  box-shadow: 0 32px 60px #000b;
+}
+.floating-gallery .float-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.floating-gallery .float-1 { left: 13%; top: 34%; --rz: -6deg; --rx: 3deg; --ry: -4deg; z-index: 1; }
+.floating-gallery .float-2 { left: 38%; top: 32%; --rz: 5deg; --rx: -3deg; --ry: 4deg; z-index: 3; }
+.floating-gallery .float-3 { left: 63%; top: 34%; --rz: -4deg; --rx: 2deg; --ry: -4deg; z-index: 4; }
+.floating-gallery .float-4 { left: 87%; top: 32%; --rz: 5deg; --rx: -3deg; --ry: 4deg; z-index: 2; }
+.floating-gallery .float-5 { left: 13%; top: 76%; --rz: 4deg; --rx: 3deg; --ry: -4deg; z-index: 3; }
+.floating-gallery .float-6 { left: 38%; top: 74%; --rz: -5deg; --rx: -2deg; --ry: 4deg; z-index: 5; }
+.floating-gallery .float-7 { left: 63%; top: 76%; --rz: 4deg; --rx: 3deg; --ry: -4deg; z-index: 6; }
+.floating-gallery .float-8 { left: 87%; top: 74%; --rz: -5deg; --rx: -3deg; --ry: 4deg; z-index: 4; }
+
+.hero-cta {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 auto;
+  width: min(100%, 660px);
+  margin: 2px auto 0;
+  text-align: center;
+}
+.hero-cta h1 {
+  margin: 0;
+  font: 700 clamp(26px, 3vw, 39px) / 1.15 Manrope, sans-serif;
+  letter-spacing: -.055em;
+}
+.hero-cta .hero-description {
+  max-width: none;
+  margin: 9px 0 17px;
+  color: #c9cbce;
+  font-size: 14px;
+}
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  min-height: 46px;
+  padding: 12px 23px;
+  border-radius: 100px;
+  background: #fff;
+  color: #000;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform .2s, background .2s;
+}
+.hero-button:hover { transform: translateY(-3px); background: #e9ecff; }
+
+/* App-like product sections: white, black, and useful hierarchy. */
+.intro-strip { display: none; }
+.content-section { background: #fff; }
+.section-index { color: #666; }
+.section-heading { display: block; }
+.section-heading h2 { max-width: 760px; margin-top: 24px; }
+.expertise-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: none;
+  gap: 18px;
+  margin: 64px 0 0;
+  border: 0;
+}
+.expertise-list article {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+  min-height: 240px;
+  padding: 32px;
+  border: 1px solid #ededed;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 15px 38px #0000000b, 0 2px 6px #00000005;
+}
+.expertise-number, .expertise-arrow { display: none; }
+.expertise-list article > div { margin-top: 0; }
+.expertise-list h3 { font-size: clamp(24px, 2.2vw, 33px); color: #000; }
+.expertise-list p { color: #555; font-size: 15px; line-height: 1.6; }
+
+.projects-section { background: #fff; }
+.project-grid { gap: 24px; }
+.project-tile:nth-child(n) { padding-top: 0; }
+.project-tile {
+  overflow: hidden;
+  border: 1px solid #ededed;
+  border-radius: 27px;
+  background: #fff;
+  box-shadow: 0 12px 34px #00000008;
+  transition: transform .25s, box-shadow .25s;
+}
+.project-tile:hover,
+.project-tile:focus-within { transform: translateY(-4px); box-shadow: 0 18px 42px #00000014; }
+.project-tile a { padding: 12px; }
+.project-image { border-radius: 17px; aspect-ratio: 1.42; }
+.project-caption { padding: 20px 10px 12px; }
+.project-caption h3 { color: #000; }
+
+.about-section { background: #fff; border-top: 1px solid #ededed; }
+.about-image { border-radius: 28px; }
+.about-content h2 { color: #000; }
+.about-content > p { color: #4d4d4d; }
+.contact-section { background: #fff; color: #000; border-top: 1px solid #ededed; }
+.contact-section .section-index { color: #666; }
+.contact-email { border-bottom-color: #000; }
+.contact-email:hover { color: var(--blue); }
+.site-footer { background: #fff; color: #626262; border-top: 1px solid #ededed; }
+.site-footer a:hover { color: #000; }
+.case-view { background: #fff; color: #000; }
+.case-title-wrap h1, .case-overview h2, .case-details h3 { color: #000; }
+.case-hero-image {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #ededed;
+  border-radius: 27px;
+}
+.case-media { gap: 20px; }
+.case-media figure {
+  overflow: hidden;
+  border: 1px solid #ededed;
+  border-radius: 23px;
+  background: #f7f7f7;
+}
+.case-media video { border-radius: 0; }
+
+@media (max-width: 900px) {
+  .expertise-list { grid-template-columns: 1fr; }
+  .expertise-list article { min-height: 210px; }
+}
+@media (max-width: 700px) {
+  .hero {
+    height: calc(100svh - 66px);
+    min-height: 730px;
+    padding: 48px 16px 27px;
+  }
+  .hero-meta { top: 18px; left: 17px; right: 17px; }
+  .hero-meta span:last-child { display: block; }
+  .floating-gallery { width: 100%; min-height: 430px; }
+  .floating-gallery .float-card {
+    width: clamp(105px, 29vw, 128px);
+    height: auto;
+    aspect-ratio: 4 / 5;
+    box-shadow: 0 13px 26px #000a;
+  }
+  .floating-gallery .float-1 { left: 16%; top: 18%; }
+  .floating-gallery .float-2 { left: 50%; top: 17%; }
+  .floating-gallery .float-3 { left: 84%; top: 18%; }
+  .floating-gallery .float-4 { left: 16%; top: 44%; }
+  .floating-gallery .float-5 { left: 50%; top: 43%; }
+  .floating-gallery .float-6 { left: 84%; top: 44%; }
+  .floating-gallery .float-7 { left: 33%; top: 70%; }
+  .floating-gallery .float-8 { left: 67%; top: 70%; }
+  .hero-cta { margin-top: 0; }
+  .hero-cta h1 { font-size: clamp(25px, 6.6vw, 32px); }
+  .hero-cta .hero-description { font-size: 12px; margin: 8px 0 14px; }
+  .hero-button { min-height: 44px; padding: 10px 20px; }
+  .expertise-list { margin-top: 44px; gap: 14px; }
+  .expertise-list article { min-height: 210px; padding: 25px; border-radius: 23px; }
+  .expertise-list article > div { margin-top: 0; }
+  .project-grid { gap: 18px; }
+  .project-tile { border-radius: 23px; }
+  .project-image { border-radius: 14px; }
+  .project-caption { padding: 14px 7px 9px; }
+  .about-image { border-radius: 23px; }
+  .case-hero-image { width: calc(100% - 32px); border-radius: 20px; }
+  .case-media figure { border-radius: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .floating-gallery .float-card { animation: none; transition: none; }
+  .project-tile, .hero-button { transition: none; }
+}

@@ -1,0 +1,41 @@
+.project-grid{display:block}
+.project-tile:nth-child(n){margin:0 0 30px;padding-top:0;min-height:520px;border:0;border-radius:34px;background:#eaf3ff;box-shadow:none}
+.project-tile:nth-child(2){background:#fff0df}
+.project-tile:nth-child(3){background:#f1edff}
+.project-tile:nth-child(4){background:#fff0f3}
+.project-tile:nth-child(5){background:#e9f0ff}
+.project-tile:nth-child(6){background:#f7edff}
+.project-tile:nth-child(7){background:#fff0e8}
+.project-tile:nth-child(8){background:#fff7df}
+.project-tile a{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:50px;align-items:center;min-height:520px;padding:clamp(32px,5vw,75px)}
+.project-summary{display:flex;flex-direction:column;align-items:flex-start;height:100%}
+.project-tags{display:flex;flex-wrap:wrap;gap:8px}
+.project-tags span{padding:8px 13px;border-radius:11px;background:#fff;font-size:12px}
+.project-summary h3{margin:auto 0 20px;font:700 clamp(33px,3.5vw,56px)/1.1 Manrope,sans-serif;letter-spacing:-.065em}
+.project-summary p{max-width:610px;margin:0 0 22px;font-size:clamp(17px,1.5vw,21px);line-height:1.5}
+.project-values{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.project-values span{max-width:320px;padding:8px 13px;border:1px solid #b6b6b6;border-radius:12px;font-size:13px;line-height:1.35}
+.project-summary small{color:#5b5b5b;font-size:11px}
+.project-open{display:inline-flex;gap:35px;align-items:center;margin-top:30px;padding:14px 20px;border-radius:15px;background:#000;color:#fff;font-size:14px}
+.project-preview{height:100%;min-height:360px;max-height:460px;overflow:hidden;border-radius:25px;background:#fff}
+.project-preview img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.project-tile:hover .project-preview img{transform:scale(1.025)}
+.case-impact-section{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:50px;width:min(1300px,calc(100% - 40px));margin:0 auto clamp(90px,10vw,150px);padding:clamp(35px,5vw,70px);border-radius:32px;background:#f4f4f4}
+.case-impact-section h2{margin:12px 0 20px;font:700 clamp(44px,5vw,72px)/1.05 Manrope,sans-serif;letter-spacing:-.07em}
+.case-impact-section p{max-width:330px;color:#454545;font-size:13px;line-height:1.5}
+.case-impact-section-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:center}
+.case-impact-section-values>div{padding:22px 0;border-top:1px solid #b8b8b8}
+.case-view[data-project="renovation"]{--case-tint:#eaf3ff}
+.case-view[data-project="ego-digital"]{--case-tint:#fff0df}
+.case-view[data-project="nexis"]{--case-tint:#f1edff}
+.case-view[data-project="cosmopet"]{--case-tint:#fff0f3}
+.case-view[data-project="edchess"]{--case-tint:#e9f0ff}
+.case-view[data-project="nimfai"]{--case-tint:#f7edff}
+.case-view[data-project="mines"]{--case-tint:#fff0e8}
+.case-view[data-project="level-complete"]{--case-tint:#fff7df}
+.case-view .case-feature,.case-view .case-impact-section{background:var(--case-tint,#f4f4f4)}
+.case-impact-section-values strong{display:block;font:700 clamp(38px,4vw,60px)/1 Manrope,sans-serif;letter-spacing:-.07em}
+.case-impact-section-values span{display:block;max-width:260px;margin-top:13px;font-size:16px;line-height:1.45}
+.case-impact-section-values .qualitative-impact strong{font-size:33px}
+@media(max-width:850px){.project-tile a{grid-template-columns:1fr;gap:32px}.project-summary h3{margin:45px 0 18px}.project-preview{height:360px}.case-impact-section{grid-template-columns:1fr;gap:20px}}
+@media(max-width:700px){.project-tile{min-height:0;margin-bottom:18px;border-radius:24px}.project-tile a{min-height:0;padding:23px;gap:25px}.project-summary h3{font-size:33px;margin:34px 0 15px}.project-summary p{font-size:16px}.project-values span{font-size:12px}.project-preview{min-height:240px;height:240px;border-radius:17px}.case-impact-section{width:calc(100% - 32px);padding:27px;border-radius:23px;margin-bottom:80px}.case-impact-section-values{gap:16px}.case-impact-section-values strong{font-size:34px}.case-impact-section-values span{font-size:13px}}
