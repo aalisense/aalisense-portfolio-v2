@@ -39,3 +39,76 @@ body :is(h1,h2,h3,h4,h5,h6,strong,b,button,.resume-button,.profile-actions a,.pr
 .work-area .project-open:hover img,.work-area .project-tile a:focus-visible .project-open img{opacity:0}
 @media (prefers-reduced-motion:reduce){.profile-actions a,.profile-actions a img,.work-area .project-open img{transition:none}}
 .profile-actions a[aria-label="LinkedIn"] img{width:21px;max-height:21px}
+
+/* Left panel toggle: only where the panel stands beside the cards. */
+.rail-toggle{display:none}
+@media (min-width:801px){
+  :is(.work-filters,.header-filters) .rail-toggle,:is(.work-filters,.header-filters) .rail-toggle:is(:hover,:focus-visible){display:grid;flex:none;place-items:center;width:32px;height:42px;margin-left:-5px;padding:0;border:0;border-radius:10px;background:none;color:#7a7a7a;cursor:pointer;transition:color .18s ease}
+  :is(.work-filters,.header-filters) .rail-toggle:is(:hover,:focus-visible){color:#111}
+  .rail-toggle svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .rail-arrow{transform-origin:15.2px 12px}
+  .rail-hidden .rail-arrow{transform:scaleX(-1)}
+  .rail-hidden .portfolio-shell{grid-template-columns:minmax(0,1fr)}
+  .rail-hidden .profile-rail{display:none}
+}
+@media (min-width:901px){.rail-hidden .work-area .project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* The panel slides out to the left while the cards spread over the free space. */
+.rail-moving .profile-rail{view-transition-name:rail}
+.rail-moving .picture-grid{view-transition-name:cards}
+.rail-moving .work-filters{view-transition-name:filters}
+.rail-moving .portfolio-header{view-transition-name:header}
+::view-transition-group(*){animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-old(rail){animation:rail-out .42s cubic-bezier(.2,.8,.2,1) both}
+::view-transition-new(rail){animation:rail-out .42s cubic-bezier(.2,.8,.2,1) reverse both}
+::view-transition-group(header){z-index:3}
+::view-transition-group(filters){z-index:2}
+@keyframes rail-out{to{transform:translateX(-110%);opacity:0}}
+
+/* Header controls share the height of the language switch. */
+.portfolio-header{--control:44px}
+.portfolio-header .language-switch{height:var(--control);align-items:stretch}
+.portfolio-header .language-switch button{padding-block:0}
+.portfolio-header .resume-button{height:var(--control);padding:4px 4px 4px 14px;border-radius:15px}
+.portfolio-header .resume-chip{width:36px;height:36px;border-radius:12px}
+.portfolio-header .resume-chip svg{width:18px;height:18px}
+.portfolio-header .header-social a{width:var(--control);height:var(--control);border-radius:14px}
+.portfolio-header .header-social a img{width:21px;height:21px}
+@media (max-width:600px){
+  .portfolio-header{--control:38px}
+  .portfolio-header .resume-button{padding:3px 3px 3px 10px;border-radius:13px}
+  .portfolio-header .resume-chip{width:32px;height:32px;border-radius:10px}
+}
+
+/* View switch: cards with descriptions or only pictures. Looks like the language switch; the tabs work the same way in both views. */
+.view-switch{display:flex;flex:none;align-items:stretch;gap:1px;height:44px;margin-left:auto;padding:4px;border-radius:16px;background:#dedede}
+:is(.work-filters,.header-filters) .view-switch button[data-view]{display:grid;place-items:center;width:42px;padding:0;border:0;border-radius:12px;background:none;color:#000;cursor:pointer}
+:is(.work-filters,.header-filters) .view-switch button[data-view][aria-pressed=true]{background:#fff}
+.view-switch svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.work-area .picture-grid{--columns:3;display:flex;align-items:flex-start;gap:14px}
+.picture-grid>div{flex:1 1 0;min-width:0}
+.rail-hidden .work-area .picture-grid{--columns:4}
+.gallery-tile{position:relative;display:block;margin-bottom:14px;overflow:hidden;border-radius:18px;background:#dcdcdc}
+.gallery-tile img{display:block;width:100%;height:auto;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.gallery-tile span{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);padding:8px 12px;border-radius:12px;background:#fff;color:#111;font-size:13px;line-height:1.25;opacity:0;transform:translateY(6px);transition:opacity .2s ease,transform .2s ease}
+.gallery-tile:is(:hover,:focus-visible) img{transform:scale(1.035)}
+.gallery-tile:is(:hover,:focus-visible) span{opacity:1;transform:none}
+.gallery-tile:focus-visible{outline:3px solid #111;outline-offset:3px}
+@media (max-width:1100px){.work-area .picture-grid{--columns:2}.rail-hidden .work-area .picture-grid{--columns:3}}
+@media (max-width:800px){.work-area .picture-grid,.rail-hidden .work-area .picture-grid{--columns:2}}
+@media (max-width:600px){.work-area .picture-grid,.rail-hidden .work-area .picture-grid{gap:8px}.gallery-tile{margin-bottom:8px;border-radius:13px}}
+@media (prefers-reduced-motion:reduce){.gallery-tile img,.gallery-tile span{transition:none}}
+/* The header has less room for the same buttons. */
+@media (min-width:1280px) and (max-width:1519px){
+  .header-filters{gap:7px}
+  .header-filters button[data-filter]{padding-inline:11px}
+}
+@media (min-width:1280px) and (max-width:1409px){.header-filters button[data-filter]{padding-inline:10px}.site-header.portfolio-header{grid-template-columns:290px minmax(0,1fr) auto}}
+@media (min-width:960px) and (max-width:1199px){
+  .work-filters{gap:5px}
+  .work-filters button[data-filter]{padding-inline:10px}
+}
+@media (min-width:960px) and (max-width:1199px){:is(.work-filters,.header-filters) .view-switch button[data-view]{width:36px}}
+@media (max-width:600px){
+  .view-switch{height:38px;padding:3px;border-radius:14px}
+  :is(.work-filters,.header-filters) .view-switch button[data-view]{width:38px;border-radius:11px}
+}

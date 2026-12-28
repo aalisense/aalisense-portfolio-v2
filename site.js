@@ -20,9 +20,9 @@ const projects = [
   },
   {
     slug:'cosmopet', title:'Cosmopet', year:'2026', category:'Ecommerce / UX', cover:'cosmopet/new-cover.png', hero:'cosmopet/hero.png', tags:['UX/UI','Ecommerce','Design system'], link:'https://cosmopet.ru/',
-    en:{intro:'A clearer account experience for pet food shoppers.',about:'A redesign of the Cosmopet ecommerce account experience. The presented screens focus on catalog and order structure, with a clearer visual hierarchy across key shopping tasks.',focus:'Make the journey from choosing pet food to managing an order easier through clearer navigation, statuses and next actions.',outcomes:['Account sections move into a dedicated side navigation.','Orders are grouped by status and use a consistent card structure.','Status, total and order contents gain clearer hierarchy.','Tracking, payment, details and repeat-order actions are easier to find.'],note:'Visuals show the redesign concept.'},
-    ru:{intro:'Более понятный личный кабинет для покупателей товаров для питомцев.',about:'Редизайн интерфейса интернет-магазина Cosmopet. Представленные экраны сосредоточены на структуре каталога и заказов и ясной визуальной иерархии.',focus:'Упростить путь от выбора корма до управления заказом: сделать навигацию предсказуемой, а состояния и действия заметными.',outcomes:['Разделы кабинета вынесены в боковую навигацию.','Заказы сгруппированы по статусам и приведены к единой структуре.','Статусы, стоимость и состав заказа получили более чёткую иерархию.','Отслеживание, оплата, детали и повторный заказ стали заметнее.'],note:'Визуальные материалы показывают концепт редизайна.'},
-    media:[['image','cosmopet/before-after-20261023.png'],['image','cosmopet/cards-extra.png'],['image','cosmopet/mobile-screens.png']]
+    en:{intro:'A redesign concept for a pet supplies store: account, orders, catalog and pet profiles.'},
+    ru:{intro:'Концепт редизайна магазина товаров для питомцев: кабинет, заказы, каталог и профили питомцев.'},
+    media:[['image','cosmopet/before-after-20261023.png'],['image','cosmopet/catalog.webp'],['image','cosmopet/cards-extra.png'],['image','cosmopet/mobile-screens.png']]
   },
   {
     slug:'edchess', title:'EdChess', year:'2024', category:'Game / Telegram', cover:'edchess/cover-study.png', hero:'edchess/cover-study.png', tags:['Game UI','Telegram Mini App'], link:'https://t.me/edchess', linkLabel:{en:'Open in Telegram ↗',ru:'Открыть в Telegram ↗'},
@@ -37,13 +37,67 @@ const projects = [
     media:[['video','nimfai/nimfai-video.mp4','nimfai/cover.png'],['image','nimfai/03.png'],['image','nimfai/05.png'],['image','nimfai/06.png'],['image','nimfai-06-large.png']]
   },
   {
-    slug:'game-interfaces', title:'Game Interfaces', year:'2024', category:'Game UI / Concepts', cover:'mines/cover.png', hero:'mines/hero.png', tags:['Game UI','Visual design'],
-    en:{intro:'Two game interface explorations: a crypto game concept and a hand-drawn level-complete screen.',about:'This case brings together two different game UI studies. Mines explores a complete visual language for a crypto game; Level Complete focuses on the moment a player finishes a level.',focus:'Show how composition, iconography and game actions change between a playable screen and a reward moment.',outcomes:['Mines: logo, game interface and icons drawn in Adobe Photoshop.','Level Complete: a hand-drawn composition and interface elements created during studies at Funji studio.'],note:'Both are concept or educational work; no released-product metrics are claimed.'},
-    ru:{intro:'Два исследования игрового UI: концепт крипто-игры и нарисованный вручную экран завершения уровня.',about:'В одном кейсе собраны две разные работы. Mines исследует цельный визуальный язык крипто-игры; Level Complete — момент завершения уровня и его элементы.',focus:'Показать, как композиция, иконки и игровые действия работают в основном экране и в момент награды.',outcomes:['Mines: логотип, интерфейс и иконки нарисованы в Adobe Photoshop.','Level Complete: композиция и элементы интерфейса нарисованы вручную во время обучения в Funji studio.'],note:'Обе работы — концепт и учебный проект; метрики запущенного продукта не заявляются.'},
+    slug:'dawgz', title:'Dawgz AI', year:'2024', category:'Website and social media', cover:'dawgz/site-cover.jpg', hero:'dawgz/cover-park.webp', tags:['Web & Content','Web3','Social media'],
+    en:{intro:'A token presale website and social media templates for the meme project Dawgz AI, all in one comic style.'},
+    ru:{intro:'Сайт предпродажи токена и шаблоны для соцсетей мем-проекта Dawgz AI, всё в одном комиксном стиле.'},
+    media:[]
+  },
+  {
+    slug:'gold-bond', title:'Gold Bond', category:'Website concepts', cover:'gold-bond/container.webp', hero:'gold-bond/container.webp', tags:['Web & Content','Logistics','Hebrew, RTL'],
+    en:{intro:'Three first-screen concepts for the website of Gold Bond Conterm, a logistics group in Israel. The interface is in Hebrew, right to left.'},
+    ru:{intro:'Три концепции первого экрана для сайта логистической группы Gold Bond Conterm в Израиле. Интерфейс на иврите, справа налево.'},
+    media:[]
+  },
+  {
+    slug:'motion-portfolio', title:'Motion Design Portfolio', category:'Portfolio website', cover:'motion-portfolio/home.jpg', hero:'motion-portfolio/home.jpg', tags:['Web & Content','AI Character','Interactive 3D'],
+    en:{intro:'A playful portfolio website for motion designer Konstantin Burdin. The main character was made with AI.'},
+    ru:{intro:'Игровой сайт-портфолио моушн-дизайнера Константина Бурдина. Главный персонаж создан с помощью ИИ.'},
+    media:[]
+  },
+  {
+    slug:'kibertronik', title:'Kibertronik', category:'Website redesign', cover:'kibertronik/after-home.jpg', hero:'kibertronik/after-home.jpg', tags:['Web & Content','Redesign','AI Character','Education'],
+    en:{intro:'Website redesign for a children’s robotics and engineering club.'},
+    ru:{intro:'Редизайн сайта детского клуба робототехники и научно-технического творчества.'},
+    media:[]
+  },
+  {
+    slug:'tapcity', title:'TapCity', year:'2024', category:'Telegram mini app, game', cover:'tapcity/overview.jpg', hero:'tapcity/overview.jpg', tags:['Game UI','Telegram Mini App','Game UX'],
+    en:{intro:'A Telegram mini app game: buy a block, put up a building, collect income and grow your city.'},
+    ru:{intro:'Игра в формате Telegram мини-приложения: купить участок, поставить здание, собирать доход и развивать город.'},
+    media:[]
+  },
+  {
+    slug:'game-interfaces', gallery:'rows', duo:[['mines/cover.png','Mines'],['level-complete/cover.png','Level Complete']], title:'Game Interfaces', year:'2024', category:'Crypto, Telegram and study games', cover:'mines/cover.png', hero:'mines/hero.png', tags:['Game UI','Visual design'],
+    en:{intro:'Crypto games, games for Telegram mini apps and study projects.',about:'I have designed many different games: crypto games, games for Telegram mini apps and study projects. Some of them are under NDA, so here is what I can show.'},
+    ru:{intro:'Криптоигры, игры для Telegram мини-приложений и учебные проекты.',about:'Я делала разные игры: криптоигры, игры для Telegram мини-приложений и учебные проекты. Часть работ под NDA, поэтому здесь то, что можно показать.'},
     media:[['image','mines/image-01.png'],['image','mines/image-02.png'],['image','level-complete/image-01.png'],['image','level-complete/image-03.png']]
   },
-  {slug:'angazhement',title:'Ангажемент',year:'2023',category:'E-commerce / UX',cover:'angazhement-preview.png',hero:'angazhement-preview.png',tags:['E-Commerce','Product & UX'],en:{intro:'A furniture storefront with clearer discovery, product cards and paths to consultation.',about:'An ecommerce website for a furniture brand, bringing catalog navigation, promotions and consultation into one shopping experience.',focus:'Make it easier to browse furniture and move from a product to an order or consultation.',outcomes:['Clear categories and product cards.','Visible consultation and ordering paths.'],note:'The case shows the storefront design; post-launch conversion data is not available.'},ru:{intro:'Сайт мебельного бренда с понятным каталогом, карточками товаров и путём к консультации.',about:'Интернет-магазин мебели с каталогом, акциями и сценариями обращения за консультацией.',focus:'Помочь выбрать мебель и перейти от просмотра к заказу.',outcomes:['Категории и карточки товаров.','Понятные пути к заказу и консультации.'],note:'В кейсе показан дизайн магазина; подтверждённых данных о конверсии после запуска пока нет.'},media:[['image','angazhement-preview.png']]},
-  {slug:'starpay',title:'StarPay',year:'2025',category:'FinTech / Website',cover:'starpay-preview.png',hero:'starpay-preview.png',tags:['B2C','Product & UX','Web & Content'],en:{intro:'A payment-service website and login experience, from introduction to sign-in.',about:'The scope covers the public website and authentication flow, not the payment platform itself.',focus:'Explain the service clearly and make the transition to sign-in predictable.',outcomes:['Website presentation and navigation.','Login flow and interface states.'],note:'The case covers the website and sign-in flow; measured post-launch impact is not available.'},ru:{intro:'Сайт платёжного сервиса и сценарий входа: от знакомства с продуктом до авторизации.',about:'В кейсе представлены сайт и вход. Сама платёжная платформа не входила в объём работы.',focus:'Понятно объяснить сервис и упростить переход к авторизации.',outcomes:['Структура сайта и навигация.','Сценарий входа и состояния интерфейса.'],note:'Кейс охватывает сайт и сценарий входа; подтверждённых результатов после запуска пока нет.'},media:[['image','starpay-preview.png']]},
+  {
+    slug:'sabra-network', title:'Sabra Network', category:'Brand identity and brand book', cover:'sabra/card-cover.jpg', hero:'sabra/cover.jpg', tags:['Branding','Logo','Visual identity','Brand book'],
+    en:{intro:'Brand identity for a network that connects Russian-speaking entrepreneurs in Israel with trusted experts.'},
+    ru:{intro:'Айдентика для сети, которая соединяет русскоязычных предпринимателей в Израиле с проверенными специалистами.'},
+    media:[]
+  },
+  {
+    slug:'banners', gallery:'banners', duo:[['banners/cover-door.jpg','Shipper: Store to Door'],['banners/cover-sky.jpg','Shipper: Fast delivery for business']], title:'Marketing Banners', category:'Advertising banners', cover:'banners/shipper-stories.jpg', hero:'banners/shipper-stories.jpg', tags:['Marketing','Banners','Visual design'],
+    en:{intro:'Ad banners and stories for a delivery service and a gaming platform.',about:'Ads for the delivery service Shipper, in English and Hebrew, and a series of promo banners for a gaming platform.'},
+    ru:{intro:'Рекламные баннеры и сторис для службы доставки и игровой платформы.',about:'Реклама службы доставки Shipper на английском и иврите и серия промобаннеров для игровой платформы.'},
+    media:[]
+  },
+  {
+    slug:'carousels', gallery:'carousels', duo:[['carousels/ai-cover.jpg','5 design decisions never hand over to AI'],['carousels/prime-cover.jpg','Твой прайм']], title:'Social Media Carousels', category:'Social media carousels', cover:'carousels/ai-decisions.jpg', hero:'carousels/ai-decisions.jpg', tags:['Social media','Carousels','Visual design'],
+    en:{intro:'Carousels for social media: from the cover to the last slide.',about:'I design carousels for brands and for my own blog. Each one has its own style and a clear order of slides.'},
+    ru:{intro:'Карусели для соцсетей: от обложки до последнего слайда.',about:'Делаю карусели для брендов и для своего блога. У каждой свой стиль и понятный порядок слайдов.'},
+    media:[]
+  },
+  {
+    slug:'presentations', gallery:'slides', duo:[['presentations/migraine-tracker.webp','Migraine Tracker'],['presentations/edchess.webp','EdChess']], title:'Presentations', category:'Pitch decks and brand books', cover:'presentations/sabra-network.webp', hero:'presentations/sabra-network.webp', tags:['Presentations','Pitch decks','Brand books'],
+    en:{intro:'Pitch decks, product presentations and brand books.',about:'I design presentations for startups and companies: pitch decks for investors, product presentations and brand books. Slides, charts and graphics share one style with the brand.'},
+    ru:{intro:'Питч-деки, презентации продуктов и брендбуки.',about:'Делаю презентации для стартапов и компаний: питч-деки для инвесторов, презентации продуктов и брендбуки. Слайды, графики и иллюстрации держатся в одном стиле с брендом.'},
+    media:[]
+  },
+  {slug:'angazhement',title:'Ангажемент',year:'2023',category:'UX prototype of an online store',cover:'angazhement-preview.png',hero:'angazhement-preview.png',tags:['UX','UX Design','Prototype','E-Commerce'],en:{intro:'UX design of an online furniture store: page structure, the path to a product and a prototype.'},ru:{intro:'UX-разработка интернет-магазина мебели: структура страницы, путь к товару и прототип.'},media:[['image','angazhement-preview.png']]},
+  {slug:'starpay',title:'StarPay',year:'2025',category:'FinTech / Website',cover:'starpay-preview.png',hero:'starpay-preview.png',tags:['B2C','Product & UX','Web & Content'],en:{intro:'A payment-service website: the home page, pages for business, sign-in with an identity check and wallet connection.',about:'The scope covers the public website and authentication flow, not the payment platform itself.',focus:'Explain the service clearly and make the transition to sign-in predictable.',outcomes:['Website presentation and navigation.','Login flow and interface states.'],note:'The case covers the website and sign-in flow; measured post-launch impact is not available.'},ru:{intro:'Сайт платёжного сервиса: главная, страницы для бизнеса, вход с проверкой личности и подключение кошелька.',about:'В кейсе представлены сайт и вход. Сама платёжная платформа не входила в объём работы.',focus:'Понятно объяснить сервис и упростить переход к авторизации.',outcomes:['Структура сайта и навигация.','Сценарий входа и состояния интерфейса.'],note:'Кейс охватывает сайт и сценарий входа; подтверждённых результатов после запуска пока нет.'},media:[['image','starpay-preview.png']]},
 ];
 
 const ui = {
@@ -54,40 +108,213 @@ const ui = {
 let lang = 'en';
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 try { lang = localStorage.getItem('alisa-portfolio-v2-language') === 'ru' ? 'ru' : 'en'; } catch (_) {}
+// A shared link can choose the language: /?lang=ru#resume
+const linkLang = new URLSearchParams(location.search).get('lang');
+if (linkLang === 'ru' || linkLang === 'en') lang = linkLang;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const asset = path => A + encodeURI(path).replace(/#/g,'%23');
 const projectLink = p => '#project/' + p.slug;
 
-let activeFilter='all';
-const workOrder=['renovation','ego-digital','edchess','cosmopet','angazhement','starpay','nexis','nimfai','game-interfaces'];
+// The tabs choose the section, the switch beside them chooses the view: 'cards' or 'pictures'. They work independently.
+let activeFilter='all', view='cards';
+const workOrder=['motion-portfolio','kibertronik','renovation','ego-digital','edchess','cosmopet','starpay','nexis','nimfai','sabra-network','dawgz','tapcity','gold-bond','game-interfaces','banners','carousels','presentations','angazhement'];
 const workMeta={
  'renovation':{filters:['product'],tags:['B2B2C','Product & UX'],title:{en:'Real Estate Renovation Platform',ru:'Платформа реновации недвижимости'},metrics:[['3 role-specific journeys','3 маршрута для разных ролей'],['6 stages made visible','6 этапов проекта на виду']]},
  'ego-digital':{filters:['web'],tags:['Web & Content','B2C'],title:{en:'EGO Digital — Corporate Website',ru:'Корпоративный сайт — EGO Digital'}},
  'edchess':{filters:['product','game'],tags:['Product & UX','Game UI'],title:{en:'EdChess — a Chess Game',ru:'EdChess — шахматная игра'}},
  'cosmopet':{filters:['product','web'],tags:['E-Commerce','Product & UX'],title:{en:'Cosmopet — Pet Supplies',ru:'Cosmopet — товары для животных'}},
- 'angazhement':{filters:['product','web'],tags:['E-Commerce','Web & Content'],title:{en:'Furniture Store',ru:'Магазин мебели'}},
+ 'angazhement':{filters:['product','web'],tags:['UX Design','E-Commerce'],title:{en:'Furniture Store — UX Design',ru:'Магазин мебели — UX-разработка'}},
  'starpay':{filters:['product','web'],tags:['B2C','Product & UX','Web & Content'],title:{en:'StarPay — Payment Service',ru:'StarPay — платёжный сервис'}},
  'nexis':{filters:['product'],tags:['Product & UX','FinTech'],title:{en:'Nexis — Trading Concept',ru:'Nexis — концепт трейдинга'}},
  'nimfai':{filters:['web'],tags:['Web & Content','AI'],title:{en:'NimfAI — Voice Agents',ru:'NimfAI — голосовые агенты'}},
- 'game-interfaces':{filters:['game','other'],tags:['Game UI','Visual Design'],title:{en:'Game Interfaces',ru:'Игровые интерфейсы'}}
+ 'dawgz':{filters:['web','other'],tags:['Web & Content','Social Media'],title:{en:'Dawgz AI — Website and Social Media',ru:'Dawgz AI — сайт и соцсети'}},
+ 'gold-bond':{filters:['web'],tags:['Web & Content','Concept'],title:{en:'Gold Bond — Website Concepts',ru:'Gold Bond — концепции сайта'}},
+ 'motion-portfolio':{filters:['web'],tags:['Web & Content','AI Character'],title:{en:'Motion Design Portfolio',ru:'Motion design portfolio'}},
+ 'kibertronik':{filters:['web'],tags:['Redesign','AI Character'],title:{en:'Kibertronik — Website Redesign',ru:'Кибертроник — редизайн сайта'}},
+ 'tapcity':{filters:['game','product'],tags:['Game UI','Telegram Mini App'],title:{en:'TapCity — a City-Building Game',ru:'TapCity — игра про строительство города'}},
+ 'game-interfaces':{filters:['game','other'],tags:['Game UI','Visual Design'],title:{en:'Game Interfaces',ru:'Игровые интерфейсы'}},
+ 'sabra-network':{filters:['other'],tags:['Branding','Visual Identity'],title:{en:'Sabra Network — Brand Identity',ru:'Sabra Network — айдентика бренда'}},
+ 'banners':{filters:['other'],tags:['Marketing','Visual Design'],title:{en:'Marketing Banners',ru:'Маркетинговые баннеры'}},
+ 'carousels':{filters:['other'],tags:['Social Media','Visual Design'],title:{en:'Social Media Carousels',ru:'Карусели для соцсетей'}},
+ 'presentations':{filters:['other'],tags:['Pitch Decks','Brand Books'],title:{en:'Presentations',ru:'Презентации'}}
 };
 const caseFacts={
   renovation:{role:['Product designer','Продуктовый дизайнер'],type:'B2B2C-платформа'},
   'ego-digital':{role:['UX/UI designer','UX/UI-дизайнер'],type:'Корпоративный сайт'},
   edchess:{role:['Game UX/UI designer','UX/UI-дизайнер игры'],type:'Игра в Telegram'},
   cosmopet:{role:['UX/UI designer','UX/UI-дизайнер'],type:'Интернет-магазин'},
-  angazhement:{role:['UX/UI designer','UX/UI-дизайнер'],type:'Интернет-магазин'},
+  angazhement:{role:['UX designer','UX-дизайнер'],type:'UX-прототип интернет-магазина'},
   starpay:{role:['UX/UI designer','UX/UI-дизайнер'],type:'Сайт платёжного сервиса'},
   nexis:{role:['Product & visual designer','Продуктовый и визуальный дизайнер'],type:'Концепт финтех-сервиса'},
   nimfai:{role:['Web designer','Веб-дизайнер'],type:'Концепт сайта AI-платформы'},
-  'game-interfaces':{role:['Game UI & visual design','Игровой UI и визуальный дизайн'],type:'Концепт и учебная работа'}
+  dawgz:{role:['Web & visual designer','Веб- и визуальный дизайнер'],type:'Сайт и соцсети'},
+  'gold-bond':{role:['Web designer','Веб-дизайнер'],type:'Концепции сайта'},
+  'motion-portfolio':{role:['Web designer, AI character','Веб-дизайнер, персонаж с ИИ'],type:'Сайт-портфолио'},
+  kibertronik:{role:['Web designer, AI character','Веб-дизайнер, персонаж с ИИ'],type:'Редизайн сайта'},
+  tapcity:{role:['Game UX/UI designer','UX/UI-дизайнер игры'],type:'Telegram мини-приложение, игра'},
+  'game-interfaces':{role:['Game UI & visual design','Игровой UI и визуальный дизайн'],type:'Криптоигры, Telegram, учебные работы'},
+  'sabra-network':{role:['Brand designer','Бренд-дизайнер'],type:'Айдентика и брендбук'},
+  banners:{role:['Visual designer','Визуальный дизайнер'],type:'Рекламные баннеры и сторис'},
+  carousels:{role:['Visual designer','Визуальный дизайнер'],type:'Карусели для соцсетей'},
+  presentations:{role:['Presentation designer','Дизайнер презентаций'],type:'Питч-деки и брендбуки'}
 };
+// The picture view of the home page: the best pictures of every case, mixed on purpose. A picture opens its case.
+// Each one is a small copy in assets/gallery: [case, file, width, height].
+const galleryPictures=[
+  ['renovation','gallery/renovation-flat.jpg',960,898],
+  ['nexis','gallery/nexis-trading-demo.jpg',960,592],
+  ['nimfai','gallery/nimfai-agent.jpg',960,378],
+  ['cosmopet','gallery/cosmopet-account.jpg',960,861],
+  ['renovation','gallery/renovation-admin.jpg',960,336],
+  ['starpay','gallery/starpay-home.jpg',960,666],
+  ['ego-digital','gallery/ego-services.jpg',960,984],
+  ['renovation','gallery/renovation-cover.jpg',960,540],
+  ['nexis','gallery/nexis-market.jpg',960,617],
+  ['starpay','gallery/starpay-verify.jpg',960,1203],
+  ['sabra-network','gallery/sabra-notepad.jpg',960,1018],
+  ['renovation','gallery/renovation-roadmap.jpg',960,2408],
+  ['starpay','gallery/starpay-exchange.jpg',960,373],
+  ['cosmopet','gallery/cosmopet-mobile-screens.jpg',960,811],
+  ['nexis','gallery/nexis-04.jpg',960,617],
+  ['motion-portfolio','gallery/motion-portfolio-home.jpg',960,546],
+  ['renovation','gallery/renovation-map.jpg',960,407],
+  ['nexis','gallery/nexis-02.jpg',960,617],
+  ['dawgz','gallery/dawgz-post-launch.jpg',960,960],
+  ['renovation','gallery/renovation-tender.jpg',960,546],
+  ['starpay','gallery/starpay-wallet.jpg',960,410],
+  ['nimfai','gallery/nimfai-05.jpg',960,551],
+  ['motion-portfolio','gallery/motion-portfolio-eating.jpg',960,546],
+  ['starpay','gallery/starpay-on-ramp.jpg',960,485],
+  ['cosmopet','gallery/cosmopet-catalog.jpg',960,956],
+  ['renovation','gallery/renovation-search.jpg',960,2078],
+  ['ego-digital','gallery/ego-vision-20261023.jpg',960,566],
+  ['nexis','gallery/nexis-cover-card.jpg',905,1194],
+  ['starpay','gallery/starpay-partners.jpg',960,386],
+  ['nimfai','gallery/nimfai-03.jpg',960,478],
+  ['sabra-network','gallery/sabra-logo-cactus.jpg',960,966],
+  ['renovation','gallery/renovation-image.jpg',960,442],
+  ['angazhement','gallery/angazhement-catalog.jpg',960,685],
+  ['starpay','gallery/starpay-dashboard.jpg',960,365],
+  ['tapcity','gallery/tapcity-city-pass-poster.jpg',616,1250],
+  ['edchess','gallery/edchess-screens.jpg',960,540],
+  ['starpay','gallery/starpay-faq.jpg',960,633],
+  ['game-interfaces','gallery/level-complete-image-01.jpg',960,540],
+  ['renovation','gallery/renovation-flat-phone.jpg',960,2066],
+  ['angazhement','gallery/angazhement-sofas.jpg',960,475],
+  ['kibertronik','gallery/kibertronik-after-phone-home.jpg',780,1688],
+  ['renovation','gallery/renovation-steps.jpg',960,408],
+  ['cosmopet','gallery/cosmopet-pets.jpg',720,1660],
+  ['sabra-network','gallery/sabra-cap.jpg',958,1219],
+  ['cosmopet','gallery/cosmopet-new-cover.jpg',905,1194],
+  ['edchess','gallery/edchess-neon.jpg',960,542],
+  ['game-interfaces','gallery/games-chest.jpg',960,1048],
+  ['starpay','gallery/starpay-wallets.jpg',960,1166],
+  ['ego-digital','gallery/ego-new-cover.jpg',905,1194],
+  ['dawgz','gallery/dawgz-post-buy.jpg',960,960],
+  ['sabra-network','gallery/sabra-keychain.jpg',960,1215],
+  ['renovation','gallery/renovation-apartment.jpg',960,898],
+  ['kibertronik','gallery/kibertronik-after-wins.jpg',960,673],
+  ['motion-portfolio','gallery/motion-portfolio-phone-eating.jpg',780,1688],
+  ['gold-bond','gallery/gold-bond-port.jpg',960,748],
+  ['starpay','gallery/starpay-banner.jpg',960,223],
+  ['game-interfaces','gallery/games-mushroom-result.jpg',960,1706],
+  ['renovation','gallery/renovation-cards.jpg',960,546],
+  ['kibertronik','gallery/kibertronik-after-home.jpg',960,560],
+  ['dawgz','gallery/dawgz-cover-city.jpg',960,320],
+  ['nexis','gallery/nexis-01.jpg',960,617],
+  ['carousels','gallery/carousels-ai.jpg',960,806],
+  ['cosmopet','gallery/cosmopet-cards-extra.jpg',960,442],
+  ['nimfai','gallery/nimfai-cover.jpg',905,1194],
+  ['sabra-network','gallery/sabra-wristbands.jpg',960,453],
+  ['motion-portfolio','gallery/motion-portfolio-experience.jpg',960,546],
+  ['presentations','gallery/presentations-dabbler.jpg',960,1200],
+  ['game-interfaces','gallery/level-complete-image-03.jpg',960,540],
+  ['nimfai','gallery/nimfai-06.jpg',960,478],
+  ['sabra-network','gallery/sabra-cards.jpg',960,333],
+  ['banners','gallery/banners-shipper.jpg',960,1316],
+  ['tapcity','gallery/tapcity-overview.jpg',960,605],
+  ['presentations','gallery/presentations-sabra-network.jpg',960,1200],
+  ['game-interfaces','gallery/games-st-patrick-sale.jpg',960,540],
+  ['kibertronik','gallery/kibertronik-after-directions.jpg',960,481],
+  ['sabra-network','gallery/sabra-connect-lunch.jpg',960,1294],
+  ['edchess','gallery/edchess-cover-study.jpg',960,534],
+  ['ego-digital','gallery/ego-mahu-20261023.jpg',960,1264],
+  ['game-interfaces','gallery/games-mushroom-gui-kit.jpg',960,957],
+  ['dawgz','gallery/dawgz-cover-park.jpg',960,320],
+  ['carousels','gallery/carousels-prime.jpg',960,833],
+  ['motion-portfolio','gallery/motion-portfolio-buttons.jpg',960,540],
+  ['cosmopet','gallery/cosmopet-hero.jpg',960,295],
+  ['kibertronik','gallery/kibertronik-after-phone-directions.jpg',780,1688],
+  ['sabra-network','gallery/sabra-bag.jpg',960,500],
+  ['nexis','gallery/nexis-03.jpg',960,617],
+  ['cosmopet','gallery/cosmopet-cart.jpg',720,1624],
+  ['dawgz','gallery/dawgz-post-before-after.jpg',960,960],
+  ['game-interfaces','gallery/mines-cover.jpg',905,1194],
+  ['gold-bond','gallery/gold-bond-sky.jpg',960,748],
+  ['carousels','gallery/carousels-dinner.jpg',960,631],
+  ['sabra-network','gallery/sabra-app.jpg',960,867],
+  ['banners','gallery/banners-stories.jpg',960,1013],
+  ['tapcity','gallery/tapcity-first-build-poster.jpg',620,1252],
+  ['motion-portfolio','gallery/motion-portfolio-skills.jpg',960,546],
+  ['game-interfaces','gallery/mines-image-01.jpg',960,540],
+  ['renovation','gallery/renovation-owner-phone.jpg',960,2066],
+  ['sabra-network','gallery/sabra-phone.jpg',960,1183],
+  ['dawgz','gallery/dawgz-site-cover.jpg',960,518],
+  ['motion-portfolio','gallery/motion-portfolio-phone-skills.jpg',780,1688],
+  ['game-interfaces','gallery/games-poker.jpg',750,1624],
+  ['presentations','gallery/presentations-migraine-tracker.jpg',960,1200],
+  ['sabra-network','gallery/sabra-stage.jpg',960,619],
+  ['ego-digital','gallery/ego-hero-20261023.jpg',960,295],
+  ['starpay','gallery/starpay-help.jpg',960,533],
+  ['banners','gallery/banners-fast-24.jpg',960,960],
+  ['game-interfaces','gallery/mines-image-02.jpg',960,540],
+  ['presentations','gallery/presentations-kav-ole.jpg',960,1200],
+  ['sabra-network','gallery/sabra-poster.jpg',960,1294],
+  ['dawgz','gallery/dawgz-site-mobile-poster.jpg',616,1250],
+  ['gold-bond','gallery/gold-bond-container.jpg',960,748],
+  ['presentations','gallery/presentations-edchess.jpg',960,1200],
+];
+const galleryTile=([slug,path,w,h])=>{
+  const title=workMeta[slug].title[lang], label=(lang==='ru'?'Открыть кейс: ':'Open the case: ')+title;
+  return `<a class="gallery-tile" href="#project/${slug}" aria-label="${esc(label)}"><img src="${asset(path)}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async"><span aria-hidden="true">${esc(title)}</span></a>`;
+};
+// Pictures go into columns row by row, each one into the shortest column, so the first in the list are always at the top.
+let pictureTiles=[];
+function layoutPictures(force=false){
+  const grid=document.getElementById('projectGrid');
+  if(view!=='pictures'||!pictureTiles.length)return;
+  const count=Number(getComputedStyle(grid).getPropertyValue('--columns'))||3;
+  if(!force&&grid.children.length===count)return;
+  const columns=Array.from({length:count},()=>({el:document.createElement('div'),height:0}));
+  pictureTiles.forEach(tile=>{
+    const img=tile.firstElementChild, column=columns.reduce((a,b)=>b.height<a.height-.01?b:a);
+    column.el.append(tile);
+    column.height+=img.getAttribute('height')/img.getAttribute('width')+.05;
+  });
+  grid.replaceChildren(...columns.map(column=>column.el));
+}
 function renderGrid(){
-  const list=workOrder.map(slug=>projects.find(p=>p.slug===slug)).filter(Boolean).filter(p=>activeFilter==='all'||workMeta[p.slug].filters.includes(activeFilter));
+  const pictures=view==='pictures', inSection=slug=>activeFilter==='all'||workMeta[slug].filters.includes(activeFilter);
+  document.getElementById('projectGrid').classList.toggle('picture-grid',pictures);
+  document.querySelectorAll('[data-filter]').forEach(x=>{
+    const on=x.dataset.filter===activeFilter;
+    x.classList.toggle('active',on);
+    x.setAttribute('aria-pressed',String(on));
+  });
+  document.querySelectorAll('[data-view]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.view===view)));
+  if(pictures){
+    document.getElementById('projectGrid').innerHTML=galleryPictures.filter(([slug])=>inSection(slug)).map(galleryTile).join('');
+    pictureTiles=[...document.querySelectorAll('.gallery-tile')];
+    layoutPictures(true);
+    requestAnimationFrame(updateRailStickyTop);
+    requestAnimationFrame(updateFilterDock);
+    return;
+  }
+  const list=workOrder.map(slug=>projects.find(p=>p.slug===slug)).filter(Boolean).filter(p=>inSection(p.slug));
   document.getElementById('projectGrid').innerHTML=list.map(p=>{
     const m=workMeta[p.slug], title=m.title[lang], summary=p[lang].intro;
     const chips=(m.metrics||[]).map(v=>`<span>${esc(v[lang==='ru'?1:0])}</span>`).join('');
-    const preview=p.slug==='game-interfaces'?`<div class="project-preview project-preview--duo"><img src="${asset('mines/cover.png')}" alt="Mines" loading="lazy"><img src="${asset('level-complete/cover.png')}" alt="Level Complete" loading="lazy"></div>`:`<div class="project-preview"><img src="${asset(p.cover)}" alt="${esc(title)}" loading="lazy"></div>`;
+    const preview=p.duo?`<div class="project-preview project-preview--duo">${p.duo.map(([path,alt])=>`<img src="${asset(path)}" alt="${esc(alt)}" loading="lazy">`).join('')}</div>`:`<div class="project-preview"><img src="${asset(p.cover)}" alt="${esc(title)}" loading="lazy"></div>`;
     return `<article class="project-tile"><a href="${projectLink(p)}" aria-label="${esc(title)}">${preview}<div class="project-tags">${m.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><h2>${esc(title)}</h2><p>${esc(summary)}</p><div class="project-values">${chips}</div><span class="project-open" aria-hidden="true"><img src="assets/button-project.svg" alt=""></span></a></article>`;
   }).join('');
   requestAnimationFrame(updateRailStickyTop);
@@ -103,6 +330,45 @@ function updateRailStickyTop(){
   rail.style.setProperty('--rail-sticky-top',`${top}px`);
 }
 
+// The small button beside the filters slides the left panel away, so the cards take the whole width.
+// The choice lasts for this visit only: next time the panel with contacts is open again.
+let railHidden=false;
+try{railHidden=sessionStorage.getItem('alisa-portfolio-v2-rail')==='hidden';}catch(_){}
+function applyRail(){
+  document.body.classList.toggle('rail-hidden',railHidden);
+  const label=lang==='ru'?(railHidden?'Показать панель':'Скрыть панель'):(railHidden?'Show the panel':'Hide the panel');
+  document.querySelectorAll('[data-rail-toggle]').forEach(button=>{
+    button.setAttribute('aria-expanded',String(!railHidden));
+    button.setAttribute('aria-label',label);
+    button.title=label;
+  });
+  layoutPictures();
+  updateRailStickyTop();
+}
+function toggleRail(){
+  // Keep the card the visitor is looking at in place when the grid gets another number of columns.
+  const line=document.getElementById('siteHeader').offsetHeight;
+  const scrolled=document.getElementById('projectGrid').getBoundingClientRect().top<line;
+  const seen=scrolled?[...document.querySelectorAll('.project-tile,.gallery-tile')].find(tile=>tile.getBoundingClientRect().bottom>line+80):null;
+  const top=seen?.getBoundingClientRect().top;
+  const change=()=>{
+    railHidden=!railHidden;
+    try{sessionStorage.setItem('alisa-portfolio-v2-rail',railHidden?'hidden':'shown');}catch(_){}
+    applyRail();
+    if(seen)window.scrollBy({top:seen.getBoundingClientRect().top-top,behavior:'instant'});
+    updateFilterDock();
+  };
+  if(!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches){change();return;}
+  const cards=[...document.querySelectorAll('.project-tile')];
+  cards.forEach((card,i)=>{card.style.viewTransitionName='card-'+i;});
+  document.documentElement.classList.add('rail-moving');
+  document.startViewTransition(change).finished.finally(()=>{
+    document.documentElement.classList.remove('rail-moving');
+    cards.forEach(card=>{card.style.viewTransitionName='';});
+  });
+}
+document.querySelectorAll('[data-rail-toggle]').forEach(button=>button.addEventListener('click',toggleRail));
+
 function updateFilterDock(){
   const filters=document.querySelector('.work-filters');
   const headerFilters=document.querySelector('.header-filters');
@@ -116,76 +382,28 @@ function updateFilterDock(){
   headerFilters.setAttribute('aria-hidden',String(!dock));
 }
 
-function flowSketch(kind,step){
-  const line=(x,y,w,h=7,fill='#d8d8d8')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" fill="${fill}"/>`;
-  let content='';
-  if(kind==='chess'){
-    for(let row=0;row<4;row++)for(let col=0;col<4;col++)content+=`<rect x="${68+col*25}" y="${34+row*25}" width="25" height="25" fill="${(row+col)%2?'#eeaae9':'#faf2fa'}"/>`;
-    content+=`<circle cx="${83+step*25}" cy="71" r="7" fill="#1b1b1b"/><circle cx="132" cy="107" r="7" fill="#fff" stroke="#333"/>`;
-  }else if(kind==='exchange'){
-    content+=line(28,39,52,8,'#a2a2a2')+line(28,60,82)+`<path d="M28 113 55 96 73 102 101 72 128 82 159 48 203 65" fill="none" stroke="#ef84e7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`+line(28,126,173,4);
-  }else if(kind==='shop'||kind==='furniture'){
-    for(let i=0;i<3;i++)content+=`<rect x="${27+i*64}" y="43" width="52" height="69" rx="8" fill="${i===step%3?'#f3d6f2':'#ededed'}"/><circle cx="${53+i*64}" cy="70" r="15" fill="#fff" opacity=".8"/>`+line(31+i*64,119,43,5);
-  }else if(kind==='agent'){
-    content+=`<rect x="25" y="38" width="112" height="25" rx="12" fill="#eee"/><rect x="68" y="70" width="137" height="25" rx="12" fill="#f3d6f2"/><rect x="25" y="102" width="125" height="24" rx="12" fill="#eee"/>`;
-  }else if(kind==='game'){
-    content=step===0?`<circle cx="115" cy="82" r="40" fill="#f0d0ee"/><path d="M96 90 109 103 138 69" fill="none" stroke="#222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`:`<rect x="48" y="50" width="35" height="35" rx="9" fill="#f0d0ee"/><circle cx="116" cy="67" r="18" fill="#f0d0ee"/><path d="M163 50h24v34h-24z" fill="#f0d0ee"/>`;
-  }else{
-    content+=line(27,38,99,10,'#b8b8b8')+line(27,55,71);
-    if(step%4===0)content+=`<rect x="27" y="79" width="78" height="49" rx="9" fill="#eee"/><rect x="113" y="79" width="87" height="49" rx="9" fill="#f3d6f2"/>`+line(35,112,52,5,'#bbb')+line(122,112,61,5,'#d583d0');
-    if(step%4===1)content+=`<rect x="27" y="80" width="173" height="47" rx="9" fill="#f3d6f2"/>`+line(39,94,121,7,'#fff')+line(39,109,103,6,'#fff')+line(39,123,141,3,'#ca73c5');
-    if(step%4===2)content+=`<rect x="27" y="78" width="173" height="51" rx="9" fill="#f4f4f4"/>`+line(46,88,134,6,'#c8c8c8')+`<circle cx="38" cy="107" r="5" fill="#ef8ee8"/>`+line(50,104,114,6)+`<circle cx="38" cy="121" r="5" fill="#fff" stroke="#aaa"/>`+line(50,118,85,6);
-    if(step%4===3)content+=`<rect x="27" y="79" width="173" height="30" rx="9" fill="#f4f4f4"/>`+line(39,91,104,6)+`<rect x="94" y="116" width="106" height="19" rx="9" fill="#ef8ee8"/>`;
-  }
-  return `<svg viewBox="0 0 230 158" aria-hidden="true" focusable="false"><rect x="1" y="1" width="228" height="156" rx="17" fill="#fff" stroke="#e4e4e4"/><rect x="1" y="1" width="228" height="23" rx="17" fill="#f6f6f6"/><circle cx="16" cy="13" r="3" fill="#ef8ee8"/><circle cx="27" cy="13" r="3" fill="#d6d6d6"/><circle cx="38" cy="13" r="3" fill="#d6d6d6"/>${content}</svg>`;
-}
-
+// Only the real estate platform is told step by step. Every other case is short: what it is, then the screens.
+// Projects with `gallery` are a description and all the pictures at once.
 function renderCase(p){
   if(p.slug==='renovation'){renderRealEstateCase(p);return;}
-  const isRu=lang==='ru', isGame=p.slug==='game-interfaces', c=p[lang], title=workMeta[p.slug]?.title[lang]||p.title;
-  const idx=projects.indexOf(p), next=projects[(idx+1)%projects.length];
-  const extra=caseExtras[p.slug], journey=caseJourneys[p.slug][lang], decisions=caseDecisions[p.slug][lang];
-  const label=isRu?{
-    back:'← Все проекты',role:'Роль',type:'Формат',period:'Период',next:'Следующий проект',
-    nav:['Задача',isGame?'Элементы':'Сценарий','Решения','Экраны','Итог'],
-    sections:['Контекст и задача',isGame?'Два визуальных подхода':'Путь пользователя','Ключевые решения','Выборка экранов','Что получилось'],
-    problem:'Проблема',solution:'Решение',
-    focus:'Фокус работы',screens:'Экраны показывают только те части работы, которые раскрывают решения выше.'
-  }:{
-    back:'← All projects',role:'Role',type:'Project type',period:'Period',next:'Next project',
-    nav:['Challenge',isGame?'Elements':'Journey','Decisions','Screens','Outcome'],
-    sections:['Context and challenge',isGame?'Two visual directions':'The user journey','Key decisions','Selected screens','What the design delivered'],
-    problem:'Problem',solution:'Solution',
-    focus:'Design focus',screens:'These screens show the parts of the work that make the decisions above concrete.'
-  };
-  const ids=['case-context','case-flow','case-solution','case-screens','case-impact'];
-  const section=(id,num,heading,body)=>`<section class="re-section case-chapter" id="${id}"><div class="case-chapter-heading"><span>${num}</span><h2>${esc(heading)}</h2></div>${body}</section>`;
-  const decision=([problem,solution])=>`<div class="re-decision"><div class="re-problem"><span>${label.problem}</span><p>${esc(problem)}</p></div><span class="re-decision-arrow" aria-hidden="true">→</span><div class="re-solution"><span aria-hidden="true">✓</span><div><small>${label.solution}</small><p>${esc(solution)}</p></div></div></div>`;
-  const media=(index)=>{
+  const isRu=lang==='ru', c=p[lang], title=workMeta[p.slug]?.title[lang]||p.title, work=caseFacts[p.slug];
+  const label=isRu
+    ?{role:'Роль',type:'Формат',period:'Период',about:'О проекте',screens:'Экраны'}
+    :{role:'Role',type:'Project type',period:'Period',about:'About the project',screens:'Screens'};
+  const tags=p.tags.slice(1), facts=[[label.role,work.role[isRu?1:0]],[label.type,isRu?work.type:p.category]];
+  if(p.year){tags.push(p.year);facts.push([label.period,p.year]);}
+  if(p.gallery){renderCasePage(p,{title,intro:c.about,tags,facts,nav:[],hero:'',chapters:csMosaic(p)});return;}
+  if(caseStories[p.slug]){renderCasePage(p,{title,intro:c.intro,tags,facts,nav:caseStories[p.slug].chapters.filter(x=>x.tab).map(x=>[x.tab.id,x.tab[lang]]),hero:csStoryHero(p,title),chapters:csStory(p,title)});return;}
+  const extra=caseExtras[p.slug];
+  const media=index=>{
     const [type,path,poster]=p.media[index], caption=extra.captions[lang][index]||title;
-    const content=type==='video'?`<video controls muted playsinline preload="metadata" poster="${asset(poster||p.cover)}" aria-label="${esc(caption)}"><source src="${asset(path)}" type="video/mp4"></video>`:`<img src="${asset(path)}" alt="${esc(caption)}" loading="lazy">`;
-    return `<figure class="re-media case-gallery-item"><div class="re-image-frame">${content}</div><figcaption>${esc(caption)}</figcaption></figure>`;
+    return type==='video'?csVideo(path,poster||p.cover,caption):csShot(path,caption);
   };
-  const gallery=(caseGallerySelection[p.slug]||p.media.map((_,i)=>i)).map(i=>`${p.slug==='game-interfaces'&&i===2?'<h3 class="case-gallery-group">Level Complete · study</h3>':''}${media(i)}`).join('');
-  const hero=p.slug==='game-interfaces'?`<div class="re-image-frame case-duo-hero"><img src="${asset('mines/hero.png')}" alt="Mines"><img src="${asset('level-complete/hero.png')}" alt="Level Complete"></div>`:`<div class="re-image-frame"><img src="${asset(p.hero)}" alt="${esc(extra.hero[lang])}"></div>`;
-  const liveLink=p.link?`<a class="case-visit" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer">${p.linkLabel?.[lang]||ui[lang].visitSite}</a>`:'';
-  const view=document.getElementById('caseView');
-  view.dataset.project=p.slug;
-  view.innerHTML=`
-    <div class="case-nav re-nav"><a href="#projects">${label.back}</a><span>${String(idx+1).padStart(2,'0')} / ${String(projects.length).padStart(2,'0')}</span></div>
-    <header class="case-feature re-feature"><div class="case-kicker">${p.tags.slice(1).map(x=>`<span>${esc(x)}</span>`).join('')}<span>${esc(p.year)}</span></div><h1>${esc(title)}</h1><p>${esc(c.intro)}</p></header>
-    <div class="re-container">
-      <figure class="re-media re-hero-media">${hero}<figcaption>${esc(extra.hero[lang])}</figcaption></figure>
-      <div class="case-facts re-facts"><div><span>${label.role}</span><strong>${esc(caseFacts[p.slug].role[isRu?1:0])}</strong></div><div><span>${label.type}</span><strong>${esc(isRu?caseFacts[p.slug].type:p.category)}</strong></div><div><span>${label.period}</span><strong>${esc(p.year)}</strong></div>${liveLink}</div>
-      <nav class="case-toc re-toc" aria-label="${isRu?'Разделы кейса':'Case sections'}">${label.nav.map((name,i)=>`<button type="button" data-case-jump="${ids[i]}">${esc(name)}</button>`).join('')}</nav>
-      ${section(ids[0],'01',label.sections[0],`<p class="re-lead">${esc(c.about)}</p><div class="re-callout"><strong>${label.focus}:</strong> ${esc(c.focus)}</div>`)}
-      ${section(ids[1],'02',label.sections[1],`<p class="re-lead">${esc(isGame?(isRu?'Две работы сопоставлены по роли игрового экрана, визуальных элементов и момента завершения уровня.':'The two studies are compared through the roles of the game screen, visual elements and level completion.'):(isRu?'Сценарий связывает точку входа, основное действие и следующий шаг.':'The journey connects the entry point, the main task and what happens next.'))}</p><ol class="re-flow-list">${journey.map((step,i)=>`<li><span>${String(i+1).padStart(2,'0')}</span><strong>${esc(step)}</strong></li>`).join('')}</ol>`)}
-      ${section(ids[2],'03',label.sections[2],`<div class="case-decisions">${decisions.map(decision).join('')}</div>`)}
-      ${section(ids[3],'04',label.sections[3],`<p class="re-support-copy">${label.screens}</p>${p.slug==='game-interfaces'?'<h3 class="case-gallery-group">Mines · concept</h3>':''}<div class="case-curated-gallery">${gallery}</div>`)}
-      <section class="case-impact-section re-impact case-chapter" id="${ids[4]}"><div class="case-chapter-heading"><span>05</span><h2>${esc(label.sections[4])}</h2></div><p class="re-lead">${esc(c.note)}</p><ul class="case-deliverables">${c.outcomes.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>
-    </div>
-    <a class="case-next" href="${projectLink(next)}"><span>${label.next}</span><strong>${esc(workMeta[next.slug]?.title[lang]||next.title)}</strong><span class="case-next-arrow" aria-hidden="true">↗</span></a>`;
-  document.title=title+' — '+(isRu?'Алиса Васильева':'Alisa Vasileva');
+  const about=csChapter('case-about',0,label.about,csLead(c.about)
+    +`<ul class="cs-done">${c.outcomes.map(x=>`<li>${csIcon.check}<span>${esc(x)}</span></li>`).join('')}</ul>`
+    +(caseConceptNotes.includes(p.slug)?csNote(c.note):''));
+  const screens=csChapter('case-screens',0,label.screens,`<div class="cs-gallery">${(caseGallerySelection[p.slug]||p.media.map((_,i)=>i)).map(media).join('')}</div>`);
+  renderCasePage(p,{title,intro:c.intro,tags,facts,nav:[],hero:csHero(p,[[p.hero,extra.hero[lang]]]),chapters:about+screens});
 }
 document.getElementById('caseView').addEventListener('click',event=>{
   const button=event.target.closest('[data-case-jump]');
@@ -197,7 +415,7 @@ let caseTabFrame=0;
 function updateActiveCaseTab(){
   caseTabFrame=0;
   if(!document.body.classList.contains('case-open'))return;
-  const toc=document.querySelector('#caseView .case-toc');
+  const toc=document.querySelector('#caseView .cs-toc');
   if(!toc)return;
   const tabs=[...toc.querySelectorAll('[data-case-jump]')];
   const threshold=Math.max(document.getElementById('siteHeader').getBoundingClientRect().bottom+toc.offsetHeight+28,window.innerHeight*.48);
@@ -220,22 +438,29 @@ function updateActiveCaseTab(){
 }
 function requestCaseTabUpdate(){if(!caseTabFrame)caseTabFrame=requestAnimationFrame(updateActiveCaseTab);}
 
-function route(){
+// Where the visitor left the picture view: the way back from a case leads to the same picture.
+let galleryScroll=0;
+function route(keepScroll=false){
   const hash=decodeURIComponent(location.hash.slice(1));
   const requestedSlug=hash.startsWith('project/')?hash.slice(8):'';
   const slug=['mines','level-complete'].includes(requestedSlug)?'game-interfaces':requestedSlug;
   if(slug!==requestedSlug)history.replaceState(null,'','#project/'+slug);
+  if(hash==='gallery'&&view!=='pictures'){view='pictures';renderGrid();}
   const p=projects.find(x=>x.slug===slug);
-  document.getElementById('homeView').hidden=!!p;
-  document.getElementById('caseView').hidden=!p;
-  document.body.classList.toggle('case-open',!!p);
+  const isResume=hash==='resume', isPage=!!p||isResume, home=document.getElementById('homeView');
+  if(isPage&&!home.hidden)galleryScroll=window.scrollY;
+  const returning=!isPage&&home.hidden&&view==='pictures'&&['gallery','projects'].includes(hash);
+  home.hidden=isPage;
+  document.getElementById('caseView').hidden=!isPage;
+  document.body.classList.toggle('case-open',isPage);
   requestAnimationFrame(updateFilterDock);
-  if(p){
-    renderCase(p);
+  if(isPage){
+    const y=keepScroll?window.scrollY:0;
+    if(p)renderCase(p);else renderResume();
     document.documentElement.style.scrollBehavior='auto';
-    window.scrollTo(0,0);
+    window.scrollTo(0,y);
     requestAnimationFrame(()=>{document.documentElement.style.scrollBehavior='';updateActiveCaseTab();});
-  }else{document.title=lang==='ru'?'Алиса Васильева — дизайнер цифровых продуктов':'Alisa Vasileva — Product Designer';if(hash&&hash!=='home'){requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView());}else if(hash==='home'){window.scrollTo(0,0);}}
+  }else{document.title=lang==='ru'?'Алиса Васильева — дизайнер цифровых продуктов':'Alisa Vasileva — Product Designer';if(returning){requestAnimationFrame(()=>window.scrollTo({top:galleryScroll,behavior:'instant'}));}else if(hash&&hash!=='home'){requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView());}else if(hash==='home'){window.scrollTo(0,0);}}
 }
 
 function setLanguage(next){
@@ -244,36 +469,43 @@ function setLanguage(next){
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));
   document.querySelectorAll('[data-i18n]').forEach(el=>{el.innerHTML=ui[lang][el.dataset.i18n];});
   document.querySelectorAll('[data-copy-en]').forEach(el=>{el.textContent=el.dataset['copy'+(lang==='ru'?'Ru':'En')];});
+  document.querySelectorAll('[data-title-en]').forEach(el=>{el.title=el.dataset['title'+(lang==='ru'?'Ru':'En')];});
   document.querySelectorAll('[data-alt-en]').forEach(el=>{el.alt=el.dataset['alt'+(lang==='ru'?'Ru':'En')];});
+  applyRail();
   document.querySelectorAll('[data-aria-en]').forEach(el=>{el.setAttribute('aria-label',el.dataset['aria'+(lang==='ru'?'Ru':'En')]);});
   renderGrid();
   try{localStorage.setItem('alisa-portfolio-v2-language',lang);}catch(_){}
-  route();
+  route(true);
 }
 
 document.getElementById('year').textContent=new Date().getFullYear();
 renderGrid();
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{
-  activeFilter=b.dataset.filter;
-  document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter===activeFilter));
+// After a change of section or view the page stays where it is. Only when the visitor is already deep in the grid,
+// the new grid starts from its beginning, right under the bar with the tabs.
+function showGrid(){
+  const grid=document.getElementById('projectGrid'), filters=document.querySelector('.work-filters');
+  const header=document.getElementById('siteHeader').offsetHeight;
+  const bar=header+(getComputedStyle(filters).position==='sticky'?filters.offsetHeight:0);
+  const y=window.scrollY, deep=grid.getBoundingClientRect().top<bar;
   renderGrid();
-  const area=document.querySelector('.work-area');
-  const grid=document.getElementById('projectGrid');
-  requestAnimationFrame(()=>{
-    if(getComputedStyle(area).overflowY==='auto'){
-      area.scrollTo({top:area.scrollTop+grid.getBoundingClientRect().top-area.getBoundingClientRect().top-12,behavior:'instant'});
-    }else{
-      window.scrollTo({top:window.scrollY+grid.getBoundingClientRect().top-document.getElementById('siteHeader').offsetHeight-12,behavior:'instant'});
-    }
-    updateFilterDock();
-  });
+  window.scrollTo({top:deep?window.scrollY+grid.getBoundingClientRect().top-bar-12:y,behavior:'instant'});
+  updateFilterDock();
+}
+document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;showGrid();}));
+// A second press on the chosen picture view goes back to the cards.
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{
+  const next=b.dataset.view==='pictures'&&view==='pictures'?'cards':b.dataset.view;
+  if(next===view)return;
+  view=next;
+  history.replaceState(null,'',view==='pictures'?'#gallery':'#projects');
+  showGrid();
 }));
 document.querySelector('.work-area').addEventListener('scroll',updateFilterDock,{passive:true});
 window.addEventListener('scroll',()=>{updateFilterDock();requestCaseTabUpdate();},{passive:true});
-window.addEventListener('resize',()=>{updateRailStickyTop();updateFilterDock();requestCaseTabUpdate();});
-window.addEventListener('hashchange',route);
-window.addEventListener('load',()=>{if(location.hash.startsWith('#project/'))window.scrollTo({top:0,behavior:'instant'});});
+window.addEventListener('resize',()=>{layoutPictures();updateRailStickyTop();updateFilterDock();requestCaseTabUpdate();});
+window.addEventListener('hashchange',()=>route());
+window.addEventListener('load',()=>{if(location.hash.startsWith('#project/')||location.hash==='#resume')window.scrollTo({top:0,behavior:'instant'});});
 setLanguage(lang);
 
 if(document.getElementById('floatingGallery') && matchMedia('(prefers-reduced-motion: no-preference) and (pointer: fine)').matches){

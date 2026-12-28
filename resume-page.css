@@ -1,0 +1,114 @@
+/* Resume page. Cards, spacing and buttons come from case-page.css. */
+.cv-page{--gap:16px;--pad:clamp(24px,2.8vw,36px)}
+.cv-page .cs-top .cs-visit{min-height:44px}
+.cv-page h2{color:#080808;font-size:20px;line-height:1.2;letter-spacing:-.025em}
+.cv-header{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:20px 24px}
+.cv-header>img{width:96px;height:96px;border-radius:50%;object-fit:cover}
+.cv-name{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.cv-name h1{color:#000;font-size:clamp(30px,3.6vw,46px);line-height:1.1;letter-spacing:-.045em}
+.cv-name span{padding:6px 13px;border-radius:999px;background:var(--accent);color:#111;font-size:14px;line-height:1.3}
+.cs-page .cv-role{margin-top:6px;color:var(--quiet);font-size:clamp(17px,1.6vw,21px);line-height:1.35}
+.cv-summary{grid-column:1/-1;max-width:52em;color:var(--text);font-size:17px;line-height:1.55;text-wrap:pretty}
+.cv-header address{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;font-style:normal}
+.cv-header address a{display:inline-flex;align-items:center;min-height:44px;padding:0 17px;border-radius:14px;background:var(--soft);color:#111;font-size:15px;transition:background-color .18s ease}
+.cv-header address a:is(:hover,:focus-visible){background:var(--accent)}
+.cv-header address span{display:none}
+
+/* White card underneath: on the gray page the pink looked dull. */
+.cs-page .cv-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:12px;border-radius:28px;background:#fff}
+.cv-metrics li{padding:20px 22px;border-radius:18px;background:#ffdcfb}
+.cv-metrics strong{display:block;color:#111;font-size:34px;line-height:1.1;letter-spacing:-.045em}
+.cv-metrics span{display:block;margin-top:4px;color:#4d3d4c;font-size:14px;line-height:1.35}
+
+.cv-columns{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:var(--gap);align-items:start}
+.cv-side{display:grid;gap:var(--gap)}
+.cv-side .cs-card{padding:24px}
+.cv-side h2{margin-bottom:16px;font-size:18px}
+.cv-experience>ol>li{display:grid;grid-template-columns:116px minmax(0,1fr);gap:20px;padding:24px 0;border-top:1px solid #e8e8e8}
+.cv-experience>ol>li:first-child{margin-top:20px}
+.cv-experience>ol>li:last-child{padding-bottom:0}
+.cv-when{color:var(--quiet);font-size:15px;line-height:1.45}
+.cv-when strong{display:block;color:#111;white-space:nowrap}
+.cv-what h3{color:#111;font-size:18px;line-height:1.35;letter-spacing:-.02em}
+.cv-what h3 em{display:inline-block;margin-left:8px;padding:3px 10px;border-radius:999px;background:var(--pink);color:#111;font-size:13px;font-style:normal;line-height:1.4;letter-spacing:0;vertical-align:2px;white-space:nowrap}
+.cv-what ul{display:grid;gap:6px;margin-top:10px}
+.cv-what li{position:relative;padding-left:18px;color:var(--text);font-size:15px;line-height:1.5;text-wrap:pretty}
+.cv-what li::before{content:'';position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.cs-page .cv-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cv-links a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:12px;background:var(--soft);color:#111;font-size:14px;transition:background-color .18s ease}
+.cv-links a:is(:hover,:focus-visible){background:var(--accent)}
+.cv-skills{display:grid;gap:16px}
+.cv-skills dt{margin-bottom:4px;color:#111;font-size:15px;line-height:1.35;font-weight:700!important}
+.cv-skills dd{color:var(--quiet);font-size:14px;line-height:1.5}
+.cv-chips{display:flex;flex-wrap:wrap;gap:7px}
+.cv-chips li{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--soft);color:#222;font-size:14px;line-height:1.3}
+.cv-tools li{padding-left:8px}
+.cv-tools img{width:22px;height:22px;border-radius:6px;object-fit:contain}
+.cs-page .cv-asana{width:22px;height:22px;fill:#f06a6a;stroke:none}
+.cv-pairs{display:grid;gap:10px;font-size:15px;line-height:1.4}
+.cv-pairs>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px}
+.cv-pairs dt{color:#111}
+.cv-pairs dd{color:var(--quiet)}
+
+@media(max-width:900px){.cv-columns{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+  .cv-page{--gap:12px;--pad:22px 20px}
+  .cv-header{grid-template-columns:72px minmax(0,1fr);gap:16px}
+  .cv-header>img{width:72px;height:72px}
+  .cs-page .cv-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px;border-radius:24px}
+  .cv-metrics li{padding:16px;border-radius:17px}
+  .cv-experience>ol>li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .cv-when{display:flex;gap:8px}
+  .cv-side .cs-card{padding:22px 20px}
+}
+
+/* Printing and the downloadable PDF: two A4 columns, no site chrome */
+@media print{
+  @page{size:A4;margin:8mm 10mm}
+  body.case-open,.case-view{background:#fff!important}
+  .site-header,.site-footer,.skip-link,.cs-top,.cv-links svg{display:none!important}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  /* Manrope loses the letter b when text is read back from a PDF; Arial stays readable for hiring systems. */
+  .case-view .cv-page,.case-view .cv-page *{font-family:Arial,Helvetica,sans-serif!important;letter-spacing:0!important}
+  .case-view{min-height:0;padding:0}
+  .cs-page.cv-page{--gap:7px;width:100%;padding:0;zoom:1.07}
+  /* English text is shorter, so it can be larger on the same single page */
+  html[lang=en] .cs-page.cv-page{zoom:1.15}
+  .cv-page .cs-card{padding:0;border-radius:0;box-shadow:none}
+  .cv-page h2{font-size:12.5px}
+  .cv-header{grid-template-columns:58px minmax(0,1fr);gap:7px 14px}
+  .cv-header>img{width:58px;height:58px}
+  .cv-name h1{font-size:24px}
+  .cv-name span{padding:3px 9px;font-size:9.5px}
+  .cs-page .cv-role{margin-top:1px;font-size:13px}
+  .cv-summary{max-width:none;font-size:10.5px;line-height:1.45}
+  .cv-header address{gap:4px 16px}
+  .cv-header address a{min-height:0;padding:0;background:none;font-size:10.5px;text-decoration:underline;text-underline-offset:2px}
+  .cs-page .cv-metrics{grid-template-columns:repeat(4,1fr);gap:7px;margin:0;padding:0;border-radius:0}
+  .cv-metrics li{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:9px}
+  .cv-metrics strong{font-size:17px;white-space:nowrap}
+  .cv-metrics span{margin-top:0;font-size:9px}
+  .cv-columns{grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:22px}
+  .cv-side{gap:13px}
+  .cv-side .cs-card{padding:0}
+  .cv-side h2{margin-bottom:6px;font-size:12.5px}
+  .cv-experience>ol>li{display:block;padding:7px 0;break-inside:avoid}
+  .cv-experience>ol>li:first-child{margin-top:6px}
+  .cv-when{display:flex;gap:5px;margin-bottom:1px;font-size:9.5px}
+  .cv-what h3{font-size:11.5px}
+  .cv-what h3 em{margin-left:5px;padding:1px 6px;font-size:8.5px;vertical-align:1px}
+  /* on paper the site links sit at the right of the job title to save lines */
+  .cv-what{position:relative}
+  .cs-page .cv-links{position:absolute;top:0;right:0;gap:12px;margin:0}
+  .cv-links a{min-height:0;padding:0;background:none;font-size:9.5px;text-decoration:underline;text-underline-offset:2px}
+  .cv-what ul{gap:2px;margin-top:4px}
+  .cv-what li{padding-left:10px;font-size:10px;line-height:1.42}
+  .cv-what li::before{left:1px;width:4px;height:4px}
+  .cv-skills{gap:7px}
+  .cv-skills dt{margin-bottom:1px;font-size:10px}
+  .cv-skills dd{font-size:9.5px;line-height:1.42}
+  .cv-chips{gap:4px}
+  .cv-chips li{gap:4px;padding:4px 7px;border-radius:6px;font-size:9.5px}
+  .cv-tools img,.cs-page .cv-asana{width:12px;height:12px;border-radius:3px}
+  .cv-pairs{gap:3px;font-size:10px}
+}

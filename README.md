@@ -1,6 +1,6 @@
 # Alisa Vasileva — portfolio
 
-A standalone bilingual portfolio with nine project case studies. The site is static; all images and videos needed for the pages are stored locally in `assets/`.
+A standalone bilingual portfolio with 18 projects. The site is static; all images and videos needed for the pages are stored locally in `assets/`.
 
 ## Run locally
 
