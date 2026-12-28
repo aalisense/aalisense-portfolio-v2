@@ -13,7 +13,7 @@ const projects = [
     media:[['video','ego-video-1-20261023.mp4','ego-new-cover.png'],['image','ego-vision-20261023.png'],['video','ego-video-2-20261023.mp4','ego-vision-20261023.png'],['image','ego-mahu-20261023.png'],['image','ego-section-20261023.png'],['video','ego-video-3-20261023.mp4','ego-section-20261023.png']]
   },
   {
-    slug:'nexis', title:'Nexis', year:'2026', category:'FinTech / Concept', cover:'nexis-cover-card.png', hero:'nexis-cover-hero.png', tags:['UX/UI','FinTech','Motion'],
+    slug:'nexis', card:'cards/nexis.jpg', title:'Nexis', year:'2026', category:'FinTech / Concept', cover:'nexis-cover-card.png', hero:'nexis-cover-hero.png', tags:['UX/UI','FinTech','Motion'],
     en:{intro:'A crypto exchange concept from market discovery to a trading workspace.',about:'Nexis is a crypto exchange interface concept for web and mobile. The materials map a path from market and asset discovery to a portfolio view and a detailed trading workspace.',focus:'A vivid lime accent anchors the brand and campaign screens, while dark surfaces organize dense market information and trading tools.',outcomes:['Homepage and platform introduction.','Market overview, prices and asset cards.','Mobile portfolio and a spot trading workspace.'],note:'This is a concept and demo. Prices and balances shown in the screens are illustrative.'},
     ru:{intro:'Концепт криптобиржи: от знакомства с рынком до торгового рабочего пространства.',about:'Nexis — концепт интерфейса криптовалютной биржи для веба и мобильных экранов. Материалы показывают путь от обзора рынков и активов до портфеля и торгового интерфейса.',focus:'Яркий лаймовый акцент выделяет бренд и маркетинговые экраны; тёмные поверхности структурируют насыщенные рыночные данные и инструменты.',outcomes:['Главная страница и знакомство с платформой.','Обзор рынков, цены и карточки активов.','Мобильный портфель и рабочее место для спотовой торговли.'],note:'Это концепт и демо. Цены и балансы на экранах иллюстративны.'},
     media:[['video','nexis-home-screen.m4v','nexis-01.png'],['video','nexis-motion.m4v','nexis-cover-card.png'],['image','nexis-02.png'],['image','nexis-03.png'],['image','nexis-04.png'],['image','nexis-05.png'],['image','nexis-trading-demo.png'],['image','nexis-01.png'],['video','nexis-video.mp4','nexis-cover-card.png']]
@@ -31,19 +31,19 @@ const projects = [
     media:[['image','edchess/neon.png'],['image','edchess/screens.png']]
   },
   {
-    slug:'nimfai', title:'NimfAI', year:'2026', category:'AI / Website concept', cover:'nimfai/cover.png', hero:'nimfai-cover-large.png', tags:['UX/UI','AI','Website'],
+    slug:'nimfai', card:'cards/nimfai.jpg', title:'NimfAI', year:'2026', category:'AI / Website concept', cover:'nimfai/cover.png', hero:'nimfai-cover-large.png', tags:['UX/UI','AI','Website'],
     en:{intro:'Introducing a voice AI platform through a clear agent-creation journey.',about:'NimfAI is a landing page concept for a platform of voice AI agents. The page introduces agent creation and presents workflows for sales, support and appointment scenarios.',focus:'Show the platform through a clear path: try an agent, create one and see how its workflow is configured.',outcomes:['Sales: initial conversation and request qualification.','Support: responses to common questions.','Appointments: gathering details and selecting a time.'],note:'NimfAI is presented as a concept.'},
     ru:{intro:'Платформа голосовых AI-агентов с понятным сценарием создания агента.',about:'NimfAI — концепт лендинга платформы голосовых AI-агентов. Страница знакомит с созданием агента и показывает сценарии продаж, поддержки и записи.',focus:'Показать ценность платформы через понятный путь: попробовать агента, создать своего и увидеть, как он настраивается.',outcomes:['Продажи: первичный диалог и квалификация запроса.','Поддержка: ответы на типовые вопросы.','Запись: сбор деталей и выбор времени.'],note:'NimfAI представлен как концепт.'},
     media:[['video','nimfai/nimfai-video.mp4','nimfai/cover.png'],['image','nimfai/03.png'],['image','nimfai/05.png'],['image','nimfai/06.png'],['image','nimfai-06-large.png']]
   },
   {
-    slug:'dawgz', title:'Dawgz AI', year:'2024', category:'Website and social media', cover:'dawgz/site-cover.jpg', hero:'dawgz/cover-park.webp', tags:['Web & Content','Web3','Social media'],
+    slug:'dawgz', card:'cards/dawgz.jpg', title:'Dawgz AI', year:'2024', category:'Website and social media', cover:'dawgz/site-cover.jpg', hero:'dawgz/cover-park.webp', tags:['Web & Content','Web3','Social media'],
     en:{intro:'A token presale website and social media templates for the meme project Dawgz AI, all in one comic style.'},
     ru:{intro:'Сайт предпродажи токена и шаблоны для соцсетей мем-проекта Dawgz AI, всё в одном комиксном стиле.'},
     media:[]
   },
   {
-    slug:'gold-bond', title:'Gold Bond', category:'Website concepts', cover:'gold-bond/container.webp', hero:'gold-bond/container.webp', tags:['Web & Content','Logistics','Hebrew, RTL'],
+    slug:'gold-bond', card:'cards/gold-bond.jpg', title:'Gold Bond', category:'Website concepts', cover:'gold-bond/container.webp', hero:'gold-bond/container.webp', tags:['Web & Content','Logistics','Hebrew, RTL'],
     en:{intro:'Three first-screen concepts for the website of Gold Bond Conterm, a logistics group in Israel. The interface is in Hebrew, right to left.'},
     ru:{intro:'Три концепции первого экрана для сайта логистической группы Gold Bond Conterm в Израиле. Интерфейс на иврите, справа налево.'},
     media:[]
@@ -67,7 +67,7 @@ const projects = [
     media:[]
   },
   {
-    slug:'game-interfaces', gallery:'rows', duo:[['mines/cover.png','Mines'],['level-complete/cover.png','Level Complete']], title:'Game Interfaces', year:'2024', category:'Crypto, Telegram and study games', cover:'mines/cover.png', hero:'mines/hero.png', tags:['Game UI','Visual design'],
+    slug:'game-interfaces', card:'cards/game-interfaces.jpg', gallery:'rows', title:'Game Interfaces', year:'2024', category:'Crypto, Telegram and study games', cover:'mines/cover.png', hero:'mines/hero.png', tags:['Game UI','Visual design'],
     en:{intro:'Crypto games, games for Telegram mini apps and study projects.',about:'I have designed many different games: crypto games, games for Telegram mini apps and study projects. Some of them are under NDA, so here is what I can show.'},
     ru:{intro:'Криптоигры, игры для Telegram мини-приложений и учебные проекты.',about:'Я делала разные игры: криптоигры, игры для Telegram мини-приложений и учебные проекты. Часть работ под NDA, поэтому здесь то, что можно показать.'},
     media:[['image','mines/image-01.png'],['image','mines/image-02.png'],['image','level-complete/image-01.png'],['image','level-complete/image-03.png']]
@@ -79,7 +79,7 @@ const projects = [
     media:[]
   },
   {
-    slug:'banners', gallery:'banners', duo:[['banners/cover-door.jpg','Shipper: Store to Door'],['banners/cover-sky.jpg','Shipper: Fast delivery for business']], title:'Marketing Banners', category:'Advertising banners', cover:'banners/shipper-stories.jpg', hero:'banners/shipper-stories.jpg', tags:['Marketing','Banners','Visual design'],
+    slug:'banners', card:'cards/banners.jpg', gallery:'banners', title:'Marketing Banners', category:'Advertising banners', cover:'banners/shipper-stories.jpg', hero:'banners/shipper-stories.jpg', tags:['Marketing','Banners','Visual design'],
     en:{intro:'Ad banners and stories for a delivery service and a gaming platform.',about:'Ads for the delivery service Shipper, in English and Hebrew, and a series of promo banners for a gaming platform.'},
     ru:{intro:'Рекламные баннеры и сторис для службы доставки и игровой платформы.',about:'Реклама службы доставки Shipper на английском и иврите и серия промобаннеров для игровой платформы.'},
     media:[]
@@ -158,122 +158,29 @@ const caseFacts={
   carousels:{role:['Visual designer','Визуальный дизайнер'],type:'Карусели для соцсетей'},
   presentations:{role:['Presentation designer','Дизайнер презентаций'],type:'Питч-деки и брендбуки'}
 };
-// The picture view of the home page: the best pictures of every case, mixed on purpose. A picture opens its case.
-// Each one is a small copy in assets/gallery: [case, file, width, height].
-const galleryPictures=[
-  ['renovation','gallery/renovation-flat.jpg',960,898],
-  ['nexis','gallery/nexis-trading-demo.jpg',960,592],
-  ['nimfai','gallery/nimfai-agent.jpg',960,378],
-  ['cosmopet','gallery/cosmopet-account.jpg',960,861],
-  ['renovation','gallery/renovation-admin.jpg',960,336],
-  ['starpay','gallery/starpay-home.jpg',960,666],
-  ['ego-digital','gallery/ego-services.jpg',960,984],
-  ['renovation','gallery/renovation-cover.jpg',960,540],
-  ['nexis','gallery/nexis-market.jpg',960,617],
-  ['starpay','gallery/starpay-verify.jpg',960,1203],
-  ['sabra-network','gallery/sabra-notepad.jpg',960,1018],
-  ['renovation','gallery/renovation-roadmap.jpg',960,2408],
-  ['starpay','gallery/starpay-exchange.jpg',960,373],
-  ['cosmopet','gallery/cosmopet-mobile-screens.jpg',960,811],
-  ['nexis','gallery/nexis-04.jpg',960,617],
-  ['motion-portfolio','gallery/motion-portfolio-home.jpg',960,546],
-  ['renovation','gallery/renovation-map.jpg',960,407],
-  ['nexis','gallery/nexis-02.jpg',960,617],
-  ['dawgz','gallery/dawgz-post-launch.jpg',960,960],
-  ['renovation','gallery/renovation-tender.jpg',960,546],
-  ['starpay','gallery/starpay-wallet.jpg',960,410],
-  ['nimfai','gallery/nimfai-05.jpg',960,551],
-  ['motion-portfolio','gallery/motion-portfolio-eating.jpg',960,546],
-  ['starpay','gallery/starpay-on-ramp.jpg',960,485],
-  ['cosmopet','gallery/cosmopet-catalog.jpg',960,956],
-  ['renovation','gallery/renovation-search.jpg',960,2078],
-  ['ego-digital','gallery/ego-vision-20261023.jpg',960,566],
-  ['nexis','gallery/nexis-cover-card.jpg',905,1194],
-  ['starpay','gallery/starpay-partners.jpg',960,386],
-  ['nimfai','gallery/nimfai-03.jpg',960,478],
-  ['sabra-network','gallery/sabra-logo-cactus.jpg',960,966],
-  ['renovation','gallery/renovation-image.jpg',960,442],
-  ['angazhement','gallery/angazhement-catalog.jpg',960,685],
-  ['starpay','gallery/starpay-dashboard.jpg',960,365],
-  ['tapcity','gallery/tapcity-city-pass-poster.jpg',616,1250],
-  ['edchess','gallery/edchess-screens.jpg',960,540],
-  ['starpay','gallery/starpay-faq.jpg',960,633],
-  ['game-interfaces','gallery/level-complete-image-01.jpg',960,540],
-  ['renovation','gallery/renovation-flat-phone.jpg',960,2066],
-  ['angazhement','gallery/angazhement-sofas.jpg',960,475],
-  ['kibertronik','gallery/kibertronik-after-phone-home.jpg',780,1688],
-  ['renovation','gallery/renovation-steps.jpg',960,408],
-  ['cosmopet','gallery/cosmopet-pets.jpg',720,1660],
-  ['sabra-network','gallery/sabra-cap.jpg',958,1219],
-  ['cosmopet','gallery/cosmopet-new-cover.jpg',905,1194],
-  ['edchess','gallery/edchess-neon.jpg',960,542],
-  ['game-interfaces','gallery/games-chest.jpg',960,1048],
-  ['starpay','gallery/starpay-wallets.jpg',960,1166],
-  ['ego-digital','gallery/ego-new-cover.jpg',905,1194],
-  ['dawgz','gallery/dawgz-post-buy.jpg',960,960],
-  ['sabra-network','gallery/sabra-keychain.jpg',960,1215],
-  ['renovation','gallery/renovation-apartment.jpg',960,898],
-  ['kibertronik','gallery/kibertronik-after-wins.jpg',960,673],
-  ['motion-portfolio','gallery/motion-portfolio-phone-eating.jpg',780,1688],
-  ['gold-bond','gallery/gold-bond-port.jpg',960,748],
-  ['starpay','gallery/starpay-banner.jpg',960,223],
-  ['game-interfaces','gallery/games-mushroom-result.jpg',960,1706],
-  ['renovation','gallery/renovation-cards.jpg',960,546],
-  ['kibertronik','gallery/kibertronik-after-home.jpg',960,560],
-  ['dawgz','gallery/dawgz-cover-city.jpg',960,320],
-  ['nexis','gallery/nexis-01.jpg',960,617],
-  ['carousels','gallery/carousels-ai.jpg',960,806],
-  ['cosmopet','gallery/cosmopet-cards-extra.jpg',960,442],
-  ['nimfai','gallery/nimfai-cover.jpg',905,1194],
-  ['sabra-network','gallery/sabra-wristbands.jpg',960,453],
-  ['motion-portfolio','gallery/motion-portfolio-experience.jpg',960,546],
-  ['presentations','gallery/presentations-dabbler.jpg',960,1200],
-  ['game-interfaces','gallery/level-complete-image-03.jpg',960,540],
-  ['nimfai','gallery/nimfai-06.jpg',960,478],
-  ['sabra-network','gallery/sabra-cards.jpg',960,333],
-  ['banners','gallery/banners-shipper.jpg',960,1316],
-  ['tapcity','gallery/tapcity-overview.jpg',960,605],
-  ['presentations','gallery/presentations-sabra-network.jpg',960,1200],
-  ['game-interfaces','gallery/games-st-patrick-sale.jpg',960,540],
-  ['kibertronik','gallery/kibertronik-after-directions.jpg',960,481],
-  ['sabra-network','gallery/sabra-connect-lunch.jpg',960,1294],
-  ['edchess','gallery/edchess-cover-study.jpg',960,534],
-  ['ego-digital','gallery/ego-mahu-20261023.jpg',960,1264],
-  ['game-interfaces','gallery/games-mushroom-gui-kit.jpg',960,957],
-  ['dawgz','gallery/dawgz-cover-park.jpg',960,320],
-  ['carousels','gallery/carousels-prime.jpg',960,833],
-  ['motion-portfolio','gallery/motion-portfolio-buttons.jpg',960,540],
-  ['cosmopet','gallery/cosmopet-hero.jpg',960,295],
-  ['kibertronik','gallery/kibertronik-after-phone-directions.jpg',780,1688],
-  ['sabra-network','gallery/sabra-bag.jpg',960,500],
-  ['nexis','gallery/nexis-03.jpg',960,617],
-  ['cosmopet','gallery/cosmopet-cart.jpg',720,1624],
-  ['dawgz','gallery/dawgz-post-before-after.jpg',960,960],
-  ['game-interfaces','gallery/mines-cover.jpg',905,1194],
-  ['gold-bond','gallery/gold-bond-sky.jpg',960,748],
-  ['carousels','gallery/carousels-dinner.jpg',960,631],
-  ['sabra-network','gallery/sabra-app.jpg',960,867],
-  ['banners','gallery/banners-stories.jpg',960,1013],
-  ['tapcity','gallery/tapcity-first-build-poster.jpg',620,1252],
-  ['motion-portfolio','gallery/motion-portfolio-skills.jpg',960,546],
-  ['game-interfaces','gallery/mines-image-01.jpg',960,540],
-  ['renovation','gallery/renovation-owner-phone.jpg',960,2066],
-  ['sabra-network','gallery/sabra-phone.jpg',960,1183],
-  ['dawgz','gallery/dawgz-site-cover.jpg',960,518],
-  ['motion-portfolio','gallery/motion-portfolio-phone-skills.jpg',780,1688],
-  ['game-interfaces','gallery/games-poker.jpg',750,1624],
-  ['presentations','gallery/presentations-migraine-tracker.jpg',960,1200],
-  ['sabra-network','gallery/sabra-stage.jpg',960,619],
-  ['ego-digital','gallery/ego-hero-20261023.jpg',960,295],
-  ['starpay','gallery/starpay-help.jpg',960,533],
-  ['banners','gallery/banners-fast-24.jpg',960,960],
-  ['game-interfaces','gallery/mines-image-02.jpg',960,540],
-  ['presentations','gallery/presentations-kav-ole.jpg',960,1200],
-  ['sabra-network','gallery/sabra-poster.jpg',960,1294],
-  ['dawgz','gallery/dawgz-site-mobile-poster.jpg',616,1250],
-  ['gold-bond','gallery/gold-bond-container.jpg',960,748],
-  ['presentations','gallery/presentations-edchess.jpg',960,1200],
-];
+// The picture view of the home page: up to five best pictures of every case, case after case, in the order of `workOrder`.
+// A picture opens its case. Each one is a small copy in assets/gallery: [file, width, height].
+const casePictures={
+  'motion-portfolio':[['motion-portfolio-home',960,546],['motion-portfolio-phone-eating',780,1688],['motion-portfolio-about',960,546],['motion-portfolio-buttons',960,540],['motion-portfolio-skills',960,546]],
+  'kibertronik':[['kibertronik-after-home',960,560],['kibertronik-after-directions',960,481],['kibertronik-after-phone-home',780,1688],['kibertronik-after-programs',960,578],['kibertronik-after-wins',960,673]],
+  'renovation':[['renovation-cover',960,540],['renovation-image',960,442],['renovation-admin',960,336],['renovation-tender',960,546],['renovation-cards',960,546]],
+  'ego-digital':[['ego-hero-20261023',960,295],['ego-new-cover',905,1194],['ego-mahu-20261023',960,1264],['ego-vision-20261023',960,566],['ego-services',960,984]],
+  'edchess':[['edchess-neon',960,542],['edchess-screens',960,540],['edchess-cover-study',960,534]],
+  'cosmopet':[['cosmopet-hero',960,295],['cosmopet-account',960,861],['cosmopet-catalog',960,956],['cosmopet-mobile-screens',960,811],['cosmopet-cards-extra',960,442]],
+  'starpay':[['starpay-home',960,666],['starpay-on-ramp',960,485],['starpay-wallets',960,1166],['starpay-wallet',960,410],['starpay-dashboard',960,365]],
+  'nexis':[['nexis-01',960,617],['nexis-trading-demo',960,592],['nexis-04',960,617],['nexis-market',960,617],['nexis-03',960,617]],
+  'nimfai':[['nimfai-05',960,551],['nimfai-agent',960,378],['nimfai-cover',905,1194],['nimfai-03',960,478],['nimfai-06',960,478]],
+  'sabra-network':[['sabra-logo-cactus',960,966],['sabra-phone',960,1183],['sabra-cards',960,333],['sabra-stage',960,619],['sabra-keychain',960,1215]],
+  'dawgz':[['dawgz-site-cover',960,518],['dawgz-post-launch',960,960],['dawgz-site-mobile-poster',616,1250],['dawgz-post-before-after',960,960],['dawgz-cover-city',960,320]],
+  'tapcity':[['tapcity-overview',960,605],['tapcity-first-build-poster',620,1252],['tapcity-building-poster',620,1252],['tapcity-city-pass-poster',616,1250]],
+  'gold-bond':[['gold-bond-port',960,748],['gold-bond-sky',960,748],['gold-bond-container',960,748]],
+  'game-interfaces':[['level-complete-image-01',960,540],['games-poker',750,1624],['games-st-patrick-sale',960,540],['games-mushroom-result',960,1706],['mines-image-01',960,540]],
+  'banners':[['banners-shipper',960,1316],['banners-stories',960,1013],['banners-bonuses',960,960],['banners-friday',960,960],['banners-fast-24',960,960]],
+  'carousels':[['carousels-ai',960,806],['carousels-prime',960,833],['carousels-dinner',960,631]],
+  'presentations':[['presentations-sabra-network',960,1200],['presentations-migraine-tracker',960,1200],['presentations-edchess',960,1200],['presentations-kav-ole',960,1200],['presentations-dabbler',960,1200]],
+  'angazhement':[['angazhement-photos-interface',960,597],['angazhement-photos-wireframe',960,597],['angazhement-catalog',960,685],['angazhement-cards',960,422],['angazhement-call-form',960,413]],
+};
+const galleryPictures=workOrder.flatMap(slug=>(casePictures[slug]||[]).map(([file,w,h])=>[slug,'gallery/'+file+'.jpg',w,h]));
 const galleryTile=([slug,path,w,h])=>{
   const title=workMeta[slug].title[lang], label=(lang==='ru'?'Открыть кейс: ':'Open the case: ')+title;
   return `<a class="gallery-tile" href="#project/${slug}" aria-label="${esc(label)}"><img src="${asset(path)}" alt="" width="${w}" height="${h}" loading="lazy" decoding="async"><span aria-hidden="true">${esc(title)}</span></a>`;
@@ -314,7 +221,7 @@ function renderGrid(){
   document.getElementById('projectGrid').innerHTML=list.map(p=>{
     const m=workMeta[p.slug], title=m.title[lang], summary=p[lang].intro;
     const chips=(m.metrics||[]).map(v=>`<span>${esc(v[lang==='ru'?1:0])}</span>`).join('');
-    const preview=p.duo?`<div class="project-preview project-preview--duo">${p.duo.map(([path,alt])=>`<img src="${asset(path)}" alt="${esc(alt)}" loading="lazy">`).join('')}</div>`:`<div class="project-preview"><img src="${asset(p.cover)}" alt="${esc(title)}" loading="lazy"></div>`;
+    const preview=p.duo?`<div class="project-preview project-preview--duo">${p.duo.map(([path,alt])=>`<img src="${asset(path)}" alt="${esc(alt)}" loading="lazy">`).join('')}</div>`:`<div class="project-preview"><img src="${asset(p.card||p.cover)}" alt="${esc(title)}" loading="lazy"></div>`;
     return `<article class="project-tile"><a href="${projectLink(p)}" aria-label="${esc(title)}">${preview}<div class="project-tags">${m.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><h2>${esc(title)}</h2><p>${esc(summary)}</p><div class="project-values">${chips}</div><span class="project-open" aria-hidden="true"><img src="assets/button-project.svg" alt=""></span></a></article>`;
   }).join('');
   requestAnimationFrame(updateRailStickyTop);
@@ -362,12 +269,36 @@ function toggleRail(){
   const cards=[...document.querySelectorAll('.project-tile')];
   cards.forEach((card,i)=>{card.style.viewTransitionName='card-'+i;});
   document.documentElement.classList.add('rail-moving');
-  document.startViewTransition(change).finished.finally(()=>{
+  const transition=document.startViewTransition(change);
+  transition.ready.catch(()=>{}); // The browser may skip the animation, the panel still changes.
+  transition.finished.finally(()=>{
     document.documentElement.classList.remove('rail-moving');
     cards.forEach(card=>{card.style.viewTransitionName='';});
   });
 }
 document.querySelectorAll('[data-rail-toggle]').forEach(button=>button.addEventListener('click',toggleRail));
+
+// On a phone the round photo leaves the panel as it scrolls away and takes its place in the header, left of the logo.
+// It follows the finger both ways: scrolling back up returns it to the panel. A press on it scrolls to the top.
+const headerPhoto=document.querySelector('.header-photo'), panelPhoto=document.querySelector('.profile-identity>img');
+const phoneScreen=matchMedia('(max-width: 800px)'), calmMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const smooth=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);};
+let photoWay=-1;
+function updateHeaderPhoto(){
+  const header=document.getElementById('siteHeader'), from=panelPhoto.getBoundingClientRect();
+  const active=phoneScreen.matches&&from.width>0, start=header.offsetHeight+12, length=start+from.height*.5;
+  let way=active?Math.min(1,Math.max(0,(start-from.top)/length)):0;
+  if(calmMotion.matches)way=way<1?0:1;
+  if(way===photoWay&&(way===0||way===1))return;
+  photoWay=way;
+  const size=headerPhoto.offsetWidth, k=smooth(way), top=header.getBoundingClientRect().top+headerPhoto.offsetTop;
+  const x=(from.left-headerPhoto.offsetLeft)*(1-k), y=(from.top-top)*(1-k), scale=1+(from.width/size-1)*(1-k);
+  headerPhoto.style.transform=way&&way<1?`translate(${x}px,${y}px) scale(${scale})`:'';
+  headerPhoto.classList.toggle('flying',way>0);
+  panelPhoto.style.visibility=way>0?'hidden':'';
+  header.style.setProperty('--photo-way',smooth(way*2.2).toFixed(3));
+}
+headerPhoto.addEventListener('click',()=>window.scrollTo({top:0,behavior:calmMotion.matches?'instant':'smooth'}));
 
 function updateFilterDock(){
   const filters=document.querySelector('.work-filters');
@@ -417,6 +348,7 @@ function updateActiveCaseTab(){
   if(!document.body.classList.contains('case-open'))return;
   const toc=document.querySelector('#caseView .cs-toc');
   if(!toc)return;
+  toc.classList.toggle('stuck',toc.getBoundingClientRect().top<=parseFloat(getComputedStyle(toc).top)+1);
   const tabs=[...toc.querySelectorAll('[data-case-jump]')];
   const threshold=Math.max(document.getElementById('siteHeader').getBoundingClientRect().bottom+toc.offsetHeight+28,window.innerHeight*.48);
   let active=tabs[0];
@@ -454,6 +386,7 @@ function route(keepScroll=false){
   document.getElementById('caseView').hidden=!isPage;
   document.body.classList.toggle('case-open',isPage);
   requestAnimationFrame(updateFilterDock);
+  requestAnimationFrame(updateHeaderPhoto);
   if(isPage){
     const y=keepScroll?window.scrollY:0;
     if(p)renderCase(p);else renderResume();
@@ -480,7 +413,20 @@ function setLanguage(next){
 
 document.getElementById('year').textContent=new Date().getFullYear();
 renderGrid();
-document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.lang)));
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{setLanguage(b.dataset.lang);openLanguageMenu(false);}));
+// On a phone the language is one button with a small menu.
+const languageSwitch=document.querySelector('.language-switch'), languageButton=languageSwitch.querySelector('.lang-current');
+function openLanguageMenu(open){
+  languageSwitch.classList.toggle('open',open);
+  languageButton.setAttribute('aria-expanded',String(open));
+}
+languageButton.addEventListener('click',()=>openLanguageMenu(!languageSwitch.classList.contains('open')));
+document.addEventListener('pointerdown',event=>{if(!languageSwitch.contains(event.target))openLanguageMenu(false);});
+document.addEventListener('keydown',event=>{
+  if(event.key!=='Escape'||!languageSwitch.classList.contains('open'))return;
+  openLanguageMenu(false);
+  languageButton.focus();
+});
 // After a change of section or view the page stays where it is. Only when the visitor is already deep in the grid,
 // the new grid starts from its beginning, right under the bar with the tabs.
 function showGrid(){
@@ -502,8 +448,8 @@ document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',(
   showGrid();
 }));
 document.querySelector('.work-area').addEventListener('scroll',updateFilterDock,{passive:true});
-window.addEventListener('scroll',()=>{updateFilterDock();requestCaseTabUpdate();},{passive:true});
-window.addEventListener('resize',()=>{layoutPictures();updateRailStickyTop();updateFilterDock();requestCaseTabUpdate();});
+window.addEventListener('scroll',()=>{updateHeaderPhoto();updateFilterDock();requestCaseTabUpdate();},{passive:true});
+window.addEventListener('resize',()=>{photoWay=-1;updateHeaderPhoto();layoutPictures();updateRailStickyTop();updateFilterDock();requestCaseTabUpdate();});
 window.addEventListener('hashchange',()=>route());
 window.addEventListener('load',()=>{if(location.hash.startsWith('#project/')||location.hash==='#resume')window.scrollTo({top:0,behavior:'instant'});});
 setLanguage(lang);

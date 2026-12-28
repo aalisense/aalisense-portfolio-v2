@@ -1,0 +1,77 @@
+/* The home page on a phone. On a wide screen the extra controls are out of the way. */
+.lang-current,.lang-long,.tab-short,.header-photo{display:none}
+.lang-menu,.filter-bar{display:contents}
+:is(.work-filters,.language-switch) button span{font-weight:700!important}
+
+@media (max-width:800px){
+  /* Portrait: large, the shoulders go behind the panel. */
+  .portfolio-shell{overflow-x:clip} /* the picture is wider than the screen */
+  .avatar-stage{height:min(74vw,340px);align-items:flex-start;overflow:visible}
+  .avatar-trigger{flex:none;align-self:flex-start;width:min(108vw,496px);height:auto;aspect-ratio:1164/985}
+  .avatar-stage .avatar-trigger img{width:100%;height:100%}
+  .profile-rail{overflow:visible}
+  .profile-panel{margin-top:0;padding:16px}
+  .profile-identity{flex-direction:row;align-items:center;gap:12px}
+  .profile-identity>img{flex-basis:58px;min-width:58px;width:58px;height:58px}
+  .profile-panel h1{margin:18px 0 6px;font-size:20px}
+  .profile-panel>p{margin-bottom:16px;font-size:14px;line-height:1.45}
+  .profile-skills{margin-bottom:18px}
+  .profile-skills span{padding:5px 9px;font-size:11.5px}
+  .profile-actions{grid-template-columns:52px 52px minmax(0,1fr)}
+  .profile-actions .profile-email{grid-column:auto;min-height:48px;font-size:14px}
+
+  /* The photo goes from the panel to the header and back while the page scrolls (updateHeaderPhoto in site.js). */
+  .header-photo{--size:var(--control);position:absolute;left:16px;top:calc(50% - var(--size)/2);z-index:2;display:block;width:var(--size);height:var(--size);padding:0;border:0;border-radius:50%;background:none;transform-origin:0 0;visibility:hidden;cursor:pointer}
+  .header-photo.flying{visibility:visible}
+  .header-photo img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+  .header-photo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .header-brand{transform:translateX(calc(var(--photo-way,0)*(var(--control) + 9px)))}
+  .quote-panel{margin-top:14px}
+  .work-area{padding-top:22px}
+
+  /* Sections and view in one bar. The icon shows the other view. */
+  .work-filters{display:block;margin:-10px 0 6px;padding:10px 0}
+  .filter-bar{display:flex;align-items:stretch;height:44px;padding:4px;border-radius:15px;background:#dedede}
+  .tab-long{display:none}
+  .tab-short{display:inline}
+  .work-filters .filter-bar button[data-filter]{flex:1 1 auto;min-width:0;padding:0 6px;border:0;border-radius:11px;background:none;color:#111;font-size:13px;white-space:nowrap}
+  .work-filters .filter-bar button[data-filter].active{background:#fff}
+  .filter-bar .view-switch{position:relative;height:auto;margin:0 0 0 9px;padding:0;border-radius:0;background:none}
+  .filter-bar .view-switch::before{content:"";position:absolute;left:-5px;top:8px;bottom:8px;width:1px;background:#bdbdbd}
+  .work-filters .filter-bar .view-switch button[data-view]{width:42px;border-radius:11px}
+  .work-filters .filter-bar .view-switch button[data-view][aria-pressed=true]{display:none}
+  .filter-bar .view-switch svg{width:20px;height:20px}
+
+  /* Cards: the name and the tags. */
+  .work-area .project-tile a{min-height:0;padding:10px 10px 16px}
+  .work-area .project-tile :is(p,.project-values){display:none}
+  .work-area .project-tile h2{order:1;margin:14px 66px 9px 8px;font-size:18px}
+  .work-area .project-tags{order:2;margin:0 66px 0 8px}
+  .work-area .project-tags span{font-size:12px}
+  .work-area .project-open,.work-area .project-open img{width:48px;height:48px}
+  .work-area .project-open{bottom:15px}
+
+  /* Language: one button and a small menu. */
+  .portfolio-header .language-switch{position:relative;padding:0;background:none}
+  .portfolio-header .language-switch .lang-current{display:flex;align-items:center;gap:3px;min-width:0;height:var(--control);padding:0 8px 0 12px;border-radius:13px;background:#dedede;color:#000;font-size:12px}
+  .lang-current svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s ease}
+  .open .lang-current svg{transform:rotate(180deg)}
+  .lang-menu{position:absolute;right:0;top:calc(100% + 8px);display:grid;gap:2px;width:148px;padding:5px;border-radius:16px;background:#fff;box-shadow:0 12px 34px #0000002b;visibility:hidden;opacity:0;transform:translateY(-6px) scale(.97);transform-origin:top right;transition:opacity .16s ease,transform .16s ease,visibility .16s}
+  .open .lang-menu{visibility:visible;opacity:1;transform:none}
+  .lang-short{display:none}
+  .lang-long{display:inline}
+  .portfolio-header .language-switch .lang-menu button{height:42px;padding:0 13px;border-radius:12px;color:#000;font-size:14px;text-align:left}
+  .portfolio-header .language-switch .lang-menu button[aria-pressed=true]{background:#efefef}
+}
+@media (hover:none) and (max-width:800px){
+  .work-filters .filter-bar button[data-filter]:not(.active):hover{background:none}
+  .work-filters .filter-bar button[data-filter].active:hover{background:#fff}
+}
+@media (max-width:359px){
+  .header-photo{--size:34px;left:14px}
+  .header-brand{transform-origin:0 50%;transform:translateX(calc(var(--photo-way,0)*38px)) scale(calc(1 - var(--photo-way,0)*.24))}
+  .status-pill,.years-pill{padding:4px 8px;font-size:12px}
+  .work-filters .filter-bar button[data-filter]{padding:0 3px;font-size:12px}
+  .work-filters .filter-bar .view-switch button[data-view]{width:36px}
+}
+@media (prefers-reduced-motion:reduce){.lang-menu,.lang-current svg{transition:none}}

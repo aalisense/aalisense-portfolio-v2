@@ -275,15 +275,13 @@ const caseStories={
     full:['kibertronik/after-full.jpg','The whole new home page, scroll down.','Вся новая главная, листайте вниз.'],
     fullTitle:{en:'The whole new home page',ru:'Новая главная целиком'},
     chapters:[
-      {tab:{id:'case-before',en:'Before',ru:'До'},
-       title:{en:'Before the redesign',ru:'До редизайна'},
+      {title:{en:'Before the redesign',ru:'До редизайна'},
        text:{en:'The club’s old website: home page, photos of lessons and a course page.',ru:'Старый сайт клуба: главная, фотографии занятий и страница курса.'},
        rows:[
         [['kibertronik/before-home.jpg','Before: home page.','До: главная страница.']],
         [['kibertronik/before-lessons.jpg','Before: photos of lessons and sign-up.','До: фотографии занятий и запись.'],['kibertronik/before-course.jpg','Before: course page.','До: страница курса.']]
        ]},
-      {tab:{id:'case-after',en:'After',ru:'После'},
-       title:{en:'After the redesign',ru:'После редизайна'},
+      {title:{en:'After the redesign',ru:'После редизайна'},
        text:{en:'The rabbit robot is a character made with AI. Its eyes follow the cursor. Click a video to pause it.',ru:'Кролик-робот — персонаж, созданный с помощью ИИ. Его глаза следят за курсором. Нажмите на видео, чтобы поставить на паузу.'},
        rows:[
         [['kibertronik/after-home.jpg','After: the first screen of the new website.','После: первый экран нового сайта.']],
