@@ -25,7 +25,7 @@ const projects = [
     media:[['image','cosmopet/before-after-20261023.png'],['image','cosmopet/cards-extra.png'],['image','cosmopet/mobile-screens.png']]
   },
   {
-    slug:'edchess', title:'EdChess', year:'2024', category:'Game / Telegram', cover:'edchess/24.06 PM.png', hero:'edchess/24.06 PM.png', tags:['Game UI','Telegram Mini App'], link:'https://t.me/edchess', linkLabel:{en:'Open in Telegram ↗',ru:'Открыть в Telegram ↗'},
+    slug:'edchess', title:'EdChess', year:'2024', category:'Game / Telegram', cover:'edchess/cover-study.png', hero:'edchess/cover-study.png', tags:['Game UI','Telegram Mini App'], link:'https://t.me/edchess', linkLabel:{en:'Open in Telegram ↗',ru:'Открыть в Telegram ↗'},
     en:{intro:'A mobile chess game that makes getting started approachable.',about:'EdChess is a mobile chess game in Telegram. I worked on UX/UI design within the Roobinium team, shaping onboarding and gameplay screens.',focus:'Make learning and first play approachable while keeping the chessboard clear during play.',outcomes:['Onboarding and introductory learning.','Chessboard and gameplay interface.'],note:'The original portfolio cites 31,395 monthly users on the Telegram page, 22 Oct 2026.'},
     ru:{intro:'Мобильные шахматы с понятным входом в обучение и игру.',about:'EdChess — мобильная шахматная игра в Telegram. Я работала над UX/UI в команде Roobinium, проектируя онбординг и игровые экраны.',focus:'Помочь начать играть и учиться, сохранив ясность шахматной доски во время игры.',outcomes:['Онбординг и вводное обучение.','Шахматная доска и игровой интерфейс.'],note:'В исходном портфолио указаны 31 395 пользователей в месяц по странице Telegram на 22 октября 2026 года.'},
     media:[['image','edchess/neon.png'],['image','edchess/screens.png']]
