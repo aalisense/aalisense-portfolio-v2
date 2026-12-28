@@ -44,7 +44,7 @@
 
   /* Cards: the name and the tags. */
   .work-area .project-tile a{min-height:0;padding:10px 10px 16px}
-  .work-area .project-tile :is(p,.project-values){display:none}
+  .work-area .project-tile p{display:none}
   .work-area .project-tile h2{order:1;margin:14px 66px 9px 8px;font-size:18px}
   .work-area .project-tags{order:2;margin:0 66px 0 8px}
   .work-area .project-tags span{font-size:12px}

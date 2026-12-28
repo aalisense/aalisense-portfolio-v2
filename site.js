@@ -96,7 +96,7 @@ const projects = [
     ru:{intro:'Питч-деки, презентации продуктов и брендбуки.',about:'Делаю презентации для стартапов и компаний: питч-деки для инвесторов, презентации продуктов и брендбуки. Слайды, графики и иллюстрации держатся в одном стиле с брендом.'},
     media:[]
   },
-  {slug:'angazhement',title:'Ангажемент',year:'2023',category:'UX prototype of an online store',cover:'angazhement-preview.png',hero:'angazhement-preview.png',tags:['UX','UX Design','Prototype','E-Commerce'],en:{intro:'UX design of an online furniture store: page structure, the path to a product and a prototype.'},ru:{intro:'UX-разработка интернет-магазина мебели: структура страницы, путь к товару и прототип.'},media:[['image','angazhement-preview.png']]},
+  {slug:'angazhement',title:'Ангажемент',year:'2023',category:'UX prototype of an online store',cover:'angazhement-preview.png',card:'cards/angazhement.jpg',hero:'angazhement-preview.png',tags:['UX','UX Design','Prototype','E-Commerce'],en:{intro:'UX design of an online furniture store: page structure, the path to a product and a prototype.'},ru:{intro:'UX-разработка интернет-магазина мебели: структура страницы, путь к товару и прототип.'},media:[['image','angazhement-preview.png']]},
   {slug:'starpay',title:'StarPay',year:'2025',category:'FinTech / Website',cover:'starpay-preview.png',hero:'starpay-preview.png',tags:['B2C','Product & UX','Web & Content'],en:{intro:'A payment-service website: the home page, pages for business, sign-in with an identity check and wallet connection.',about:'The scope covers the public website and authentication flow, not the payment platform itself.',focus:'Explain the service clearly and make the transition to sign-in predictable.',outcomes:['Website presentation and navigation.','Login flow and interface states.'],note:'The case covers the website and sign-in flow; measured post-launch impact is not available.'},ru:{intro:'Сайт платёжного сервиса: главная, страницы для бизнеса, вход с проверкой личности и подключение кошелька.',about:'В кейсе представлены сайт и вход. Сама платёжная платформа не входила в объём работы.',focus:'Понятно объяснить сервис и упростить переход к авторизации.',outcomes:['Структура сайта и навигация.','Сценарий входа и состояния интерфейса.'],note:'Кейс охватывает сайт и сценарий входа; подтверждённых результатов после запуска пока нет.'},media:[['image','starpay-preview.png']]},
 ];
 
@@ -119,7 +119,7 @@ const projectLink = p => '#project/' + p.slug;
 let activeFilter='all', view='cards';
 const workOrder=['motion-portfolio','kibertronik','renovation','ego-digital','edchess','cosmopet','starpay','nexis','nimfai','sabra-network','dawgz','tapcity','gold-bond','game-interfaces','banners','carousels','presentations','angazhement'];
 const workMeta={
- 'renovation':{filters:['product'],tags:['B2B2C','Product & UX'],title:{en:'Real Estate Renovation Platform',ru:'Платформа реновации недвижимости'},metrics:[['3 role-specific journeys','3 маршрута для разных ролей'],['6 stages made visible','6 этапов проекта на виду']]},
+ 'renovation':{filters:['product'],tags:['B2B2C','Product & UX'],title:{en:'Real Estate Renovation Platform',ru:'Платформа реновации недвижимости'}},
  'ego-digital':{filters:['web'],tags:['Web & Content','B2C'],title:{en:'EGO Digital — Corporate Website',ru:'Корпоративный сайт — EGO Digital'}},
  'edchess':{filters:['product','game'],tags:['Product & UX','Game UI'],title:{en:'EdChess — a Chess Game',ru:'EdChess — шахматная игра'}},
  'cosmopet':{filters:['product','web'],tags:['E-Commerce','Product & UX'],title:{en:'Cosmopet — Pet Supplies',ru:'Cosmopet — товары для животных'}},
@@ -200,6 +200,43 @@ function layoutPictures(force=false){
   });
   grid.replaceChildren(...columns.map(column=>column.el));
 }
+// With a mouse, a card shows its case in motion: a short video from assets/hover, or a second picture where there is no video.
+const hoverPictures=['edchess','sabra-network','gold-bond','banners','carousels','presentations'];
+const withMouse=matchMedia('(hover: hover) and (pointer: fine)'), calmMotion=matchMedia('(prefers-reduced-motion: reduce)');
+function playCard(tile){
+  const path=tile.dataset.hover, isVideo=path.endsWith('.mp4');
+  if(!withMouse.matches||isVideo&&calmMotion.matches)return;
+  tile.classList.add('hovered');
+  clearTimeout(tile.hoverTimer);
+  // A short pause, so that a mouse passing by does not load anything.
+  tile.hoverTimer=setTimeout(()=>{
+    let media=tile.querySelector('.card-motion');
+    if(!media){
+      media=document.createElement(isVideo?'video':'img');
+      media.className='card-motion';
+      media.setAttribute('aria-hidden','true');
+      if(isVideo){media.muted=media.loop=media.playsInline=true;media.addEventListener('playing',()=>media.classList.add('on'));}
+      else{media.alt='';media.addEventListener('load',()=>requestAnimationFrame(()=>media.classList.add('on')));}
+      media.src=path;
+      tile.querySelector('.project-preview').append(media);
+    }else if(!isVideo&&media.complete)media.classList.add('on');
+    if(isVideo)media.play().catch(()=>{}); // Without the video the cover simply stays.
+  },110);
+}
+function stopCard(tile){
+  const media=tile.querySelector('.card-motion');
+  tile.classList.remove('hovered');
+  clearTimeout(tile.hoverTimer);
+  if(!media)return;
+  media.classList.remove('on');
+  if(media.pause)tile.hoverTimer=setTimeout(()=>{media.pause();media.currentTime=0;},300);
+}
+{
+  const grid=document.getElementById('projectGrid'), tileOf=target=>target?.closest?.('.project-tile');
+  grid.addEventListener('pointerover',event=>{const tile=tileOf(event.target);if(tile&&event.pointerType!=='touch'&&!tile.contains(event.relatedTarget))playCard(tile);});
+  grid.addEventListener('pointerout',event=>{const tile=tileOf(event.target);if(tile&&!tile.contains(event.relatedTarget))stopCard(tile);});
+}
+
 function renderGrid(){
   const pictures=view==='pictures', inSection=slug=>activeFilter==='all'||workMeta[slug].filters.includes(activeFilter);
   document.getElementById('projectGrid').classList.toggle('picture-grid',pictures);
@@ -220,9 +257,8 @@ function renderGrid(){
   const list=workOrder.map(slug=>projects.find(p=>p.slug===slug)).filter(Boolean).filter(p=>inSection(p.slug));
   document.getElementById('projectGrid').innerHTML=list.map(p=>{
     const m=workMeta[p.slug], title=m.title[lang], summary=p[lang].intro;
-    const chips=(m.metrics||[]).map(v=>`<span>${esc(v[lang==='ru'?1:0])}</span>`).join('');
     const preview=p.duo?`<div class="project-preview project-preview--duo">${p.duo.map(([path,alt])=>`<img src="${asset(path)}" alt="${esc(alt)}" loading="lazy">`).join('')}</div>`:`<div class="project-preview"><img src="${asset(p.card||p.cover)}" alt="${esc(title)}" loading="lazy"></div>`;
-    return `<article class="project-tile"><a href="${projectLink(p)}" aria-label="${esc(title)}">${preview}<div class="project-tags">${m.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><h2>${esc(title)}</h2><p>${esc(summary)}</p><div class="project-values">${chips}</div><span class="project-open" aria-hidden="true"><img src="assets/button-project.svg" alt=""></span></a></article>`;
+    return `<article class="project-tile" data-hover="${asset('hover/'+p.slug+(hoverPictures.includes(p.slug)?'.jpg':'.mp4'))}"><a href="${projectLink(p)}" aria-label="${esc(title)}">${preview}<div class="project-tags">${m.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><h2>${esc(title)}</h2><p>${esc(summary)}</p><span class="project-open" aria-hidden="true"><img src="assets/button-project.svg" alt=""></span></a></article>`;
   }).join('');
   requestAnimationFrame(updateRailStickyTop);
   requestAnimationFrame(updateFilterDock);
@@ -281,7 +317,7 @@ document.querySelectorAll('[data-rail-toggle]').forEach(button=>button.addEventL
 // On a phone the round photo leaves the panel as it scrolls away and takes its place in the header, left of the logo.
 // It follows the finger both ways: scrolling back up returns it to the panel. A press on it scrolls to the top.
 const headerPhoto=document.querySelector('.header-photo'), panelPhoto=document.querySelector('.profile-identity>img');
-const phoneScreen=matchMedia('(max-width: 800px)'), calmMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const phoneScreen=matchMedia('(max-width: 800px)');
 const smooth=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x);};
 let photoWay=-1;
 function updateHeaderPhoto(){
@@ -383,6 +419,7 @@ function route(keepScroll=false){
   if(isPage&&!home.hidden)galleryScroll=window.scrollY;
   const returning=!isPage&&home.hidden&&view==='pictures'&&['gallery','projects'].includes(hash);
   home.hidden=isPage;
+  if(isPage)document.querySelectorAll('.project-tile.hovered').forEach(stopCard);
   document.getElementById('caseView').hidden=!isPage;
   document.body.classList.toggle('case-open',isPage);
   requestAnimationFrame(updateFilterDock);

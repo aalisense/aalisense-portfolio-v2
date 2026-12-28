@@ -112,3 +112,16 @@ body :is(h1,h2,h3,h4,h5,h6,strong,b,button,.resume-button,.profile-actions a,.pr
   .view-switch{height:38px;padding:3px;border-radius:14px}
   :is(.work-filters,.header-filters) .view-switch button[data-view]{width:38px;border-radius:11px}
 }
+
+/* A card under the mouse: a video or a second picture over the cover. */
+.project-preview{position:relative}
+.project-preview .card-motion{position:absolute;inset:-1px;display:block;width:calc(100% + 2px);height:calc(100% + 2px);object-fit:cover;opacity:0;transition:opacity .3s ease;pointer-events:none}
+.project-preview .card-motion.on{opacity:1}
+/* A thin edge, so that a white video does not melt into the white card. */
+.hovered .project-preview::after{content:'';position:absolute;inset:0;border:1px solid #00000012;border-radius:inherit;pointer-events:none}
+
+/* Cards on a computer are as tall as their content; cards in one row share the height. */
+@media(min-width:801px){.work-area .project-tile a{min-height:0}}
+
+/* The furniture cover is a frame of its own video: no zoom under the mouse, or the two do not line up. */
+.work-area .project-tile[data-hover*="angazhement"]:hover .project-preview img{transform:none}
