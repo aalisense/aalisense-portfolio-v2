@@ -215,8 +215,10 @@ function playCard(tile){
       media=document.createElement(isVideo?'video':'img');
       media.className='card-motion';
       media.setAttribute('aria-hidden','true');
-      if(isVideo){media.muted=media.loop=media.playsInline=true;media.addEventListener('playing',()=>media.classList.add('on'));}
-      else{media.alt='';media.addEventListener('load',()=>requestAnimationFrame(()=>media.classList.add('on')));}
+      // On a slow connection the file can arrive after the mouse has left: then the cover stays.
+      const show=()=>media.classList.toggle('on',tile.classList.contains('hovered'));
+      if(isVideo){media.muted=media.loop=media.playsInline=true;media.addEventListener('playing',show);}
+      else{media.alt='';media.addEventListener('load',()=>requestAnimationFrame(show));}
       media.src=path;
       tile.querySelector('.project-preview').append(media);
     }else if(!isVideo&&media.complete)media.classList.add('on');
