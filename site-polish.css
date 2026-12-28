@@ -9,10 +9,12 @@
 .header-social a:is(:hover,:focus-visible){background:var(--accent);transform:translateY(-2px)}
 .header-social a:is(:hover,:focus-visible) img{filter:brightness(0)}
 .header-filters{display:none}
+/* The hidden filters hang below the header. They keep a layer of their own (will-change): otherwise Chrome leaves
+   white strips of the cards under the header for a moment when the filters come back down. */
 @media(min-width:1280px){
   .portfolio-header{display:grid;grid-template-columns:372px minmax(0,1fr) auto;column-gap:24px}
   .portfolio-header .header-actions{justify-self:end}
-  .header-filters{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-width:0;opacity:0;pointer-events:none;transform:translateY(46px);transform-origin:left center;transition:opacity .25s ease,transform .48s cubic-bezier(.2,.8,.2,1)}
+  .header-filters{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-width:0;opacity:0;pointer-events:none;transform:translateY(46px);transform-origin:left center;will-change:transform,opacity;transition:opacity .25s ease,transform .48s cubic-bezier(.2,.8,.2,1)}
   .header-filters button{flex:none;white-space:nowrap;padding:11px 14px;border:1px solid #cecece;border-radius:13px;background:transparent;color:#111;font-size:14px;line-height:1.2}
   .header-filters button.active{background:#fff;border-color:#fff}
   .header-filters button:is(:hover,:focus-visible){background:var(--accent);border-color:var(--accent)}
