@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" role="img" aria-label="Draft search journey storyboard">
+<rect width="1200" height="430" rx="24" fill="#f3f3f3"/>
+<g font-family="Arial,sans-serif" fill="#222">
+<text x="42" y="35" font-size="15" font-weight="700">01 / Search</text><text x="432" y="35" font-size="15" font-weight="700">02 / Results</text><text x="822" y="35" font-size="15" font-weight="700">03 / Project</text>
+</g>
+<g fill="#fff" stroke="#aaa" stroke-width="2"><rect x="42" y="56" width="336" height="326" rx="17"/><rect x="432" y="56" width="336" height="326" rx="17"/><rect x="822" y="56" width="336" height="326" rx="17"/></g>
+<g fill="#e7e7e7"><rect x="64" y="79" width="292" height="26" rx="6"/><rect x="64" y="125" width="292" height="47" rx="9"/><rect x="64" y="192" width="292" height="130" rx="9"/><rect x="454" y="79" width="292" height="26" rx="6"/><rect x="454" y="124" width="292" height="74" rx="10"/><rect x="454" y="212" width="292" height="74" rx="10"/><rect x="844" y="79" width="292" height="26" rx="6"/><rect x="844" y="124" width="292" height="98" rx="10"/><rect x="844" y="239" width="292" height="72" rx="10"/></g>
+<g fill="#b8b8b8"><rect x="78" y="140" width="105" height="9" rx="4"/><rect x="78" y="153" width="183" height="6" rx="3"/><rect x="475" y="141" width="139" height="10" rx="4"/><rect x="475" y="158" width="188" height="6" rx="3"/><rect x="475" y="228" width="139" height="10" rx="4"/><rect x="475" y="245" width="188" height="6" rx="3"/><rect x="865" y="145" width="159" height="12" rx="5"/><rect x="865" y="167" width="218" height="7" rx="3"/><rect x="865" y="184" width="185" height="7" rx="3"/><rect x="865" y="258" width="147" height="9" rx="4"/></g>
+<g fill="#fff" stroke="#666" stroke-width="2"><circle cx="265" cy="242" r="24"/><circle cx="316" cy="279" r="17"/><circle cx="195" cy="286" r="15"/></g>
+<g fill="#444"><circle cx="265" cy="242" r="5"/><circle cx="316" cy="279" r="4"/><circle cx="195" cy="286" r="4"/><rect x="474" y="304" width="171" height="30" rx="8"/><rect x="865" y="325" width="223" height="30" rx="8"/></g>
+<g fill="#555" font-family="Arial,sans-serif" font-size="23"><text x="393" y="235">→</text><text x="783" y="235">→</text></g>
+</svg>

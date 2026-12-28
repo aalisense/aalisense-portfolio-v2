@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" fill="none">
+  <rect width="1100" height="460" rx="28" fill="#F7F7F7"/>
+  <path d="M252 134H364M252 329H364M736 231H848" stroke="#999" stroke-width="2" stroke-dasharray="7 7"/>
+  <rect x="364" y="55" width="372" height="350" rx="22" fill="white" stroke="#999" stroke-width="2"/>
+  <rect x="364" y="55" width="372" height="43" rx="22" fill="#E7E7E7"/>
+  <circle cx="389" cy="76" r="5" fill="#B5B5B5"/><circle cx="406" cy="76" r="5" fill="#B5B5B5"/><circle cx="423" cy="76" r="5" fill="#B5B5B5"/>
+  <rect x="394" y="126" width="151" height="18" rx="9" fill="#333"/>
+  <rect x="394" y="157" width="270" height="11" rx="5" fill="#D1D1D1"/>
+  <rect x="394" y="185" width="290" height="58" rx="12" fill="#EFEFEF"/>
+  <rect x="411" y="204" width="136" height="9" rx="4" fill="#AAA"/><rect x="411" y="221" width="203" height="7" rx="3" fill="#C6C6C6"/>
+  <rect x="394" y="257" width="135" height="115" rx="12" fill="#EFEFEF"/><rect x="543" y="257" width="141" height="115" rx="12" fill="#EFEFEF"/>
+  <circle cx="434" cy="291" r="17" fill="#BEBEBE"/><rect x="411" y="324" width="94" height="8" rx="4" fill="#B2B2B2"/><rect x="411" y="342" width="71" height="7" rx="3" fill="#CCC"/>
+  <circle cx="582" cy="291" r="17" fill="#BEBEBE"/><rect x="560" y="324" width="99" height="8" rx="4" fill="#B2B2B2"/><rect x="560" y="342" width="68" height="7" rx="3" fill="#CCC"/>
+  <g fill="white" stroke="#AAA" stroke-width="2"><rect x="42" y="69" width="210" height="128" rx="18"/><rect x="42" y="264" width="210" height="128" rx="18"/><rect x="848" y="166" width="210" height="128" rx="18"/></g>
+  <g fill="#C5C5C5"><circle cx="84" cy="111" r="18"/><circle cx="84" cy="307" r="18"/><circle cx="890" cy="209" r="18"/></g>
+  <g fill="#555"><rect x="116" y="99" width="106" height="12" rx="6"/><rect x="116" y="295" width="106" height="12" rx="6"/><rect x="922" y="197" width="106" height="12" rx="6"/></g>
+  <g fill="#D1D1D1"><rect x="116" y="122" width="88" height="8" rx="4"/><rect x="63" y="153" width="153" height="9" rx="4"/><rect x="63" y="170" width="116" height="8" rx="4"/><rect x="116" y="318" width="88" height="8" rx="4"/><rect x="63" y="349" width="153" height="9" rx="4"/><rect x="63" y="366" width="116" height="8" rx="4"/><rect x="922" y="220" width="88" height="8" rx="4"/><rect x="869" y="251" width="153" height="9" rx="4"/><rect x="869" y="268" width="116" height="8" rx="4"/></g>
+</svg>
